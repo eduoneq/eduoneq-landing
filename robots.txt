@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /payment
+Disallow: /payment/
+Disallow: /payment-assets/
+Disallow: /proxy/
+
+Sitemap: https://eduoneq.com/sitemap.xml

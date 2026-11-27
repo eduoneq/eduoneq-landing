@@ -12,11 +12,12 @@
 
 ## 구조
 
-빌드 도구 없는 정적 사이트 + Vercel 서버리스 함수입니다. 홈은 `/main/` 에 프리렌더된 React Router 앱이며, 루트 `index.html` 이 `/main/` 으로 리다이렉트합니다.
+빌드 도구 없는 정적 사이트 + Vercel 서버리스 함수입니다. 홈은 루트 `index.html`(v5 정적 페이지, 에셋은 `home-assets/`)이며, 문의 폼은 `/api/consultation` 으로 전송합니다. 예전 `/main/` 홈은 `vercel.json` 에서 `/` 로 리다이렉트합니다. (`/main/contact/` 등 하위 경로는 유지)
 
 ```
 eduoneq-landing/
-├── index.html                # 진입점 → /main/ 리다이렉트
+├── index.html                # v5 홈 (정적) + home-assets/
+├── robots.txt  sitemap.xml
 ├── main/                      # 라이브 앱 (홈 · contact · customers) — 프리렌더 + /assets 번들
 ├── privacy/  terms/          # 약관 페이지
 ├── api/                      # Vercel 서버리스 (consultation.js, locales.js)

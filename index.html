@@ -3,32 +3,1162 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>EDU ONEQ : 교육 AI 인프라</title>
-<meta name="description" content="입시 진단과 문서 자동화를 하나의 교육 AI 흐름으로 연결합니다.">
+<title>에듀원큐 | 학교·교육기관을 위한 문서 AI와 LMS</title>
+<meta name="description" content="에듀원큐는 HWP 문서 AI 편집 Docs-ONEQ, 생활기록부 진로 설계 AIBU, 학교·교육기관용 에듀원큐 LMS를 만듭니다. ISO 9001·14001·45001·27001 인증.">
+<link rel="canonical" href="https://eduoneq.com/">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0B1220">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="EDU ONEQ">
-<meta property="og:title" content="EDU ONEQ — 교육 AI, 기관 기준으로 관리합니다">
-<meta property="og:description" content="생활기록부 분석부터 HWP 공문서 검토까지, 기관 맞춤 교육 AI 워크플로우.">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://eduoneq.com/">
+<meta property="og:title" content="에듀원큐 EDU ONEQ">
+<meta property="og:description" content="학교와 교육기관의 문서·학습 관리 업무를 AI로 줄입니다.">
 <meta property="og:image" content="https://eduoneq.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="EDU ONEQ — 교육 AI, 기관 기준으로 관리합니다">
-<meta name="twitter:description" content="기관 맞춤 교육 AI 워크플로우.">
+<meta name="twitter:title" content="에듀원큐 EDU ONEQ">
+<meta name="twitter:description" content="학교와 교육기관의 문서·학습 관리 업무를 AI로 줄입니다.">
 <meta name="twitter:image" content="https://eduoneq.com/og-image.png">
 <link rel="icon" href="/favicon.ico?v=20260705-logo" type="image/x-icon" sizes="any">
 <link rel="icon" href="/favicon.png?v=20260705-logo" type="image/png" sizes="512x512">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=20260705-logo" sizes="180x180">
-<meta http-equiv="refresh" content="0; url=/main/?v=20260705-flow-order&root=1">
-<link rel="canonical" href="/">
-<script>
-  (function () {
-    var target = "/main/?v=20260705-flow-order&root=1" + (window.location.hash || "");
-    window.location.replace(target);
-  })();
-</script>
+<link rel="preload" href="/home-assets/fonts/PretendardVariable.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"에듀원큐","alternateName":"EDU ONEQ","url":"https://eduoneq.com/","logo":"https://eduoneq.com/home-assets/logo.svg"}</script>
+<script src="https://wcs.naver.net/wcslog.js" defer async></script>
+<script src="/config/naver-log.js" defer async></script>
+<style>
+@font-face{font-family:"Pretendard Variable";src:url("/home-assets/fonts/PretendardVariable.woff2") format("woff2");font-weight:45 920;font-display:swap}
+:root{
+  --ink:#0B1220;--ink-2:#3A4556;--ink-3:#6B7686;--line:#E6E9EF;--paper:#fff;--wash:#F5F7FA;--navy:#071A3D;
+  --b900:#083EA9;--b600:#246ACB;--b400:#4499EE;--b300:#50A6F3;--b100:#E8F1FD;
+  --grad:linear-gradient(120deg,#083EA9 0%,#246ACB 55%,#50A6F3 100%);
+  --s2:8px;--s3:12px;--s4:16px;--s5:24px;--s6:32px;--s7:48px;--s8:64px;--s9:96px;--s10:128px;
+  /* 모션 토큰 (게시물 3·4·5, 리포트 '기본 시간과 곡선') */
+  --d-press:100ms;--d-release:150ms;--d-small:200ms;--d-enter:280ms;--d-exit:180ms;--d-fill:1000ms;--d-pop:340ms;--stagger:60ms;
+  --e-out:cubic-bezier(0,0,.2,1);--e-std:cubic-bezier(.2,0,0,1);--e-enter:cubic-bezier(.05,.7,.1,1);
+  --e-exit:cubic-bezier(.3,0,.8,.15);--e-fill:cubic-bezier(.33,1,.68,1);--e-pop:cubic-bezier(.34,1.56,.64,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased;word-break:keep-all;font-size:17px;line-height:1.65;letter-spacing:-.01em;font-variant-numeric:tabular-nums}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.eyebrow{font-size:13px;font-weight:650;letter-spacing:.08em;color:var(--b600)}
+h1{font-size:clamp(38px,5.6vw,72px);line-height:1.1;letter-spacing:-.035em;font-weight:720}
+h2{font-size:clamp(28px,3.4vw,46px);line-height:1.2;letter-spacing:-.03em;font-weight:700}
+h3{font-size:21px;line-height:1.4;letter-spacing:-.02em;font-weight:660}
+.lead{font-size:clamp(16.5px,1.4vw,19px);color:var(--ink-2);line-height:1.75}
+.muted{color:var(--ink-3)}
+section{padding:var(--s10) 0}
+.sec-head{max-width:760px;margin-bottom:var(--s8)}
+.sec-head h2{margin-top:12px}
+.sec-head .lead{margin-top:var(--s4)}
+.wash{background:var(--wash)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+
+/* LMS 앱 미리보기 (oneq-lms 데모 화면 구성 참고) */
+.lms-head{display:grid;grid-template-columns:.8fr 1.2fr;gap:var(--s7);align-items:end;margin-bottom:var(--s7)}
+.lms .feat{grid-template-columns:repeat(3,1fr);margin-top:var(--s8)}
+.app{display:grid;grid-template-columns:208px 1fr;background:#F3F5F8;border-radius:20px;overflow:hidden;color:var(--ink);box-shadow:0 50px 100px -40px rgba(0,0,0,.65);border:1px solid rgba(255,255,255,.12);min-height:600px;font-size:14px}
+.app-side{background:#fff;border-right:1px solid #E6EAF0;padding:18px 12px;display:flex;flex-direction:column;gap:2px}
+.app-brand{display:flex;align-items:center;gap:8px;padding:4px 8px 14px;font-size:15px}
+.app-brand img{width:24px;height:24px}
+.app-side .grp{font-size:11.5px;color:var(--ink-3);padding:12px 10px 6px;font-weight:600}
+.mi{all:unset;box-sizing:border-box;display:flex;align-items:center;gap:10px;padding:9px 10px;border-radius:10px;font-size:13.5px;color:var(--ink-2);cursor:pointer;transition:background var(--d-small) var(--e-std),color var(--d-small) var(--e-std)}
+.mi svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round}
+.mi:hover{background:#F3F6FB}
+.mi.on{background:#E8F1FD;color:var(--b900);font-weight:650}
+.mi:focus-visible{outline:2px solid var(--b400)}
+.mi.dim{cursor:default;color:var(--ink-3)}
+.mi.dim:hover{background:none}
+.me{margin-top:auto;display:flex;gap:10px;align-items:center;padding:12px 8px 2px;border-top:1px solid #EEF1F5}
+.me b{font-size:13px;display:block}.me small{font-size:11.5px;color:var(--ink-3)}
+.av{width:30px;height:30px;border-radius:50%;background:#EEF1F5;display:grid;place-items:center;font-size:12px;font-weight:650;color:var(--ink-2)}
+.app-main{display:flex;flex-direction:column;min-width:0}
+.app-top{display:flex;justify-content:space-between;align-items:center;padding:14px 22px;background:#fff;border-bottom:1px solid #E6EAF0;font-size:12.5px;color:var(--ink-2)}
+.app-body{position:relative;padding:22px;flex:1}
+.view{display:none}
+.view.on{display:block;animation:vIn 280ms var(--e-enter)}
+@keyframes vIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.view .meta{font-size:12px;color:var(--ink-3)}
+.hello{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;margin:2px 0 14px;flex-wrap:wrap}
+.hello h3{font-size:21px;letter-spacing:-.02em}
+.hello .date{font-size:12.5px;color:var(--ink-3)}
+.next{display:flex;justify-content:space-between;align-items:center;background:#E8F1FD;border-radius:14px;padding:14px 18px;margin-bottom:14px}
+.next small{display:block;font-size:11.5px;color:var(--b600);font-weight:600}
+.next b{display:block;font-size:19px;margin:2px 0}
+.next span{font-size:12px;color:var(--ink-2)}
+.next .pill{background:var(--b600);color:#fff;font-weight:600;padding:8px 14px;border-radius:10px;font-size:12.5px}
+.cols{display:grid;grid-template-columns:1.25fr 1fr;gap:12px}
+.stack{display:grid;gap:12px;align-content:start}
+.box{background:#fff;border-radius:14px;padding:14px 16px;border:1px solid #EAEEF3}
+.bh{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:8px}
+.bh b{font-size:14px}.bh em{font-style:normal;font-size:11.5px;color:var(--ink-3)}
+.tt{display:grid;grid-template-columns:34px repeat(5,1fr);gap:3px;font-size:11px;text-align:center}
+.tt span{padding:6px 2px;border-radius:6px;background:#F7F8FA;color:var(--ink-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tt .h{background:none;color:var(--ink-3);font-weight:600}
+.tt .p{background:none;color:var(--ink-3)}
+.tt .today{background:#EEF4FD}
+.tt .now{background:var(--b600);color:#fff;font-weight:650}
+.tt.big{font-size:12.5px;gap:5px}.tt.big span{padding:10px 4px}
+.tt.big span small{display:block;font-size:10.5px;color:var(--ink-3);margin-top:2px}
+.tt.big .now small{color:#DCE8FB}
+.tasks{list-style:none;display:grid}
+.tasks li{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #F0F2F6}
+.tasks li:first-child{border-top:0}
+.tasks b{font-size:13px;display:block}.tasks small{font-size:11.5px;color:var(--ink-3)}
+.tasks.lg li{padding:13px 4px}.tasks.lg b{font-size:14px}
+.tasks .done b{color:var(--ink-3)}
+.dd{font-size:12px;font-weight:650;color:var(--ink-3);flex:none}
+.dd.hot{color:var(--ink)}.dd.ok{color:var(--b600)}
+.sub{display:flex;justify-content:space-between;font-size:11.5px;color:var(--ink-3);margin-top:6px}
+.sub b{color:var(--ink)}
+.box .bar{height:6px;border-radius:99px;background:#EEF1F5;margin-top:6px;overflow:hidden}
+.box .bar i{display:block;height:100%;width:var(--w);background:var(--b600);border-radius:99px;transform-origin:left;transform:scaleX(0);transition:transform 1000ms var(--e-fill) 200ms}
+.fill-on .box .bar i{transform:none}
+.nts{list-style:none;display:grid}
+.nts li{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 2px;border-top:1px solid #F0F2F6}
+.nts li:first-child{border-top:0}
+.nts b{font-size:14px;display:inline-flex;align-items:center;gap:6px}
+.nts small{display:block;font-size:11.5px;color:var(--ink-3);margin-top:2px}
+.nts time{font-size:12px;color:var(--ink-3);flex:none}
+.nts.small li{padding:7px 0}.nts.small b{font-size:12.5px}
+.dot{width:5px;height:5px;border-radius:50%;background:var(--b600);display:inline-block}
+.seg{display:flex;gap:4px;margin-bottom:6px;border-bottom:1px solid #F0F2F6;padding-bottom:10px}
+.seg span{font-size:12.5px;padding:6px 10px;border-radius:8px;color:var(--ink-2)}
+.seg .on{background:#E8F1FD;color:var(--b900);font-weight:650}
+@media (max-width:960px){
+  .lms-head{grid-template-columns:1fr;gap:var(--s4)}
+  .lms .feat{grid-template-columns:1fr 1fr}
+  .app{grid-template-columns:1fr;min-height:0}
+  .app-side{flex-direction:row;overflow-x:auto;border-right:0;border-bottom:1px solid #E6EAF0;padding:10px;gap:4px;scrollbar-width:none}
+  .app-brand,.app-side .grp,.me,.mi.dim{display:none}
+  .mi{flex:none}
+  .cols{grid-template-columns:1fr}
+}
+@media (max-width:520px){
+  .lms .feat{grid-template-columns:1fr}
+  .app-body{padding:14px}
+  .app-top{padding:10px 14px}
+  .tt{grid-template-columns:26px repeat(5,1fr);font-size:10.5px}
+  .tt.big{font-size:11px}.tt.big span{padding:8px 1px}.tt.big span small{display:none}
+}
+/* 교육 카드 그림 (사진 대신 프로그램 구성 화면) */
+.edu-vis{width:100%;height:100%;background:linear-gradient(160deg,#EEF4FD,#F7F9FC);display:grid;place-items:center;padding:22px}
+.edu-vis .pn{width:100%;max-width:440px;background:#fff;border-radius:16px;border:1px solid #E3E9F2;box-shadow:0 20px 40px -26px rgba(8,62,169,.35);padding:16px 18px}
+.edu-vis .pn>b{font-size:13px;color:var(--ink-2);display:block;margin-bottom:10px}
+.edu-vis .pr{display:grid;grid-template-columns:34px 1fr;gap:12px;align-items:center;padding:10px 0;border-top:1px solid #F0F2F6}
+.edu-vis .ic{width:34px;height:34px;border-radius:10px;background:#E8F1FD;display:grid;place-items:center}
+.edu-vis .ic svg{width:18px;height:18px;fill:none;stroke:var(--b600);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.edu-vis .pr strong{font-size:14px;display:block}
+.edu-vis .st{display:flex;gap:6px;margin-top:6px}
+.edu-vis .st i{font-style:normal;font-size:11px;padding:3px 8px;border-radius:999px;background:#F3F5F8;color:var(--ink-2)}
+.edu-vis .st i.on{background:var(--b600);color:#fff}
+
+/* LMS 두 화면 전환 */
+.lms-switch{position:relative;display:inline-grid;grid-template-columns:1fr 1fr;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);border-radius:999px;padding:4px;margin-bottom:var(--s5)}
+.lms-switch button{all:unset;position:relative;z-index:1;cursor:pointer;padding:9px 20px;font-size:14px;font-weight:600;color:#B9C5D8;text-align:center;border-radius:999px;transition:color var(--d-small) var(--e-std)}
+.lms-switch button[aria-selected="true"]{color:var(--ink)}
+.lms-switch button:focus-visible{outline:2px solid var(--b300);outline-offset:2px}
+.lms-switch .ind{position:absolute;top:4px;bottom:4px;left:4px;width:calc(50% - 4px);background:#fff;border-radius:999px;transition:transform 280ms var(--e-std)}
+.lms-switch.adm-on .ind{transform:translateX(100%)}
+.app[hidden]{display:none}
+.app.swap-in{animation:vIn 280ms var(--e-enter)}
+.adm .mi{cursor:default}
+.adm .mi:hover{background:none}.adm .mi.on:hover{background:#E8F1FD}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:12px}
+.kpi{background:#fff;border:1px solid #EAEEF3;border-radius:14px;padding:14px 16px;display:grid;gap:8px}
+.kpi small{font-size:12px;color:var(--ink-3);font-weight:600}
+.kpi span{font-size:11.5px;color:var(--ink-3)}
+.kr{display:flex;align-items:center;gap:10px;min-height:44px}
+.kr svg{width:44px;height:44px;transform:rotate(-90deg)}
+.kr circle{fill:none;stroke-width:5}
+.kr .bg{stroke:#EEF1F5}
+.kr .fg{stroke:var(--b600);stroke-linecap:round;stroke-dasharray:100;stroke-dashoffset:100;transition:stroke-dashoffset 1000ms var(--e-fill)}
+.fill-on .kr .fg{stroke-dashoffset:calc(100 - var(--v))}
+.kr b{font-size:24px;letter-spacing:-.02em}.kr b em{font-style:normal;font-size:13px;color:var(--ink-3);margin-left:2px;font-weight:600}
+.vbars{display:grid;grid-template-columns:repeat(8,1fr);gap:8px;height:128px;align-items:end;margin-top:4px}
+.vbars div{display:grid;grid-template-rows:1fr auto;height:100%;gap:6px;text-align:center}
+.vbars i{align-self:end;display:block;height:var(--h);background:#C9DCF6;border-radius:6px 6px 3px 3px;transform-origin:bottom;transform:scaleY(0);transition:transform 1000ms var(--e-fill);transition-delay:calc(var(--i)*80ms)}
+.vbars .now i{background:var(--b600)}
+.vbars .todo i{background:#EEF1F5}
+.vbars span{font-size:11px;color:var(--ink-3)}
+.fill-on .vbars i{transform:none}
+.sess{list-style:none;display:grid}
+.sess li{display:grid;grid-template-columns:26px 1fr auto;gap:10px;align-items:center;padding:9px 0;border-top:1px solid #F0F2F6}
+.sess li:first-child{border-top:0}
+.sess .no{width:26px;height:26px;border-radius:8px;background:#F3F5F8;display:grid;place-items:center;font-size:12px;font-weight:650;color:var(--ink-2)}
+.sess b,.rep b,.log b{font-size:13px;display:block}
+.sess small,.rep small,.log small{font-size:11.5px;color:var(--ink-3)}
+.st{font-size:11.5px;font-weight:600;padding:4px 9px;border-radius:999px;background:#F3F5F8;color:var(--ink-2);white-space:nowrap}
+.st.ok{background:#E8F1FD;color:var(--b900)}
+.st.wait{background:#FFF4E0;color:#8A5A00}
+.hbars{display:grid;gap:10px}
+.hbars div{display:grid;grid-template-columns:34px 1fr 72px;gap:10px;align-items:center;font-size:12.5px}
+.hbars em{font-style:normal;font-size:11px;color:var(--ink-3);text-align:right}
+.hbars .tr{height:8px;border-radius:99px;background:#EEF1F5;overflow:hidden}
+.hbars .tr i{display:block;height:100%;width:var(--w);background:var(--b600);border-radius:99px;transform-origin:left;transform:scaleX(0);transition:transform 1000ms var(--e-fill);transition-delay:calc(var(--i)*80ms)}
+.fill-on .hbars .tr i{transform:none}
+.rep{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.log{list-style:none;display:grid}
+.log li{display:grid;grid-template-columns:8px 1fr auto;gap:10px;align-items:start;padding:7px 0}
+.log li>i{width:8px;height:8px;border-radius:50%;background:var(--b400);margin-top:6px}
+.log time{font-size:11.5px;color:var(--ink-3)}
+@media (max-width:960px){.kpis{grid-template-columns:1fr 1fr}.adm .app-side .mi:not(.on){display:none}}
+@media (max-width:520px){.lms-switch{display:grid;width:100%}.lms-switch button{padding:9px 8px;font-size:13.5px}.hbars div{grid-template-columns:30px 1fr 64px}.kr b{font-size:20px}}
+
+/* 문의 폼 검증 */
+.field{display:grid;gap:6px}
+.field>span{font-size:13px;color:#A9B3C3}
+.field>span b{color:var(--b300);font-weight:600;margin-left:2px}
+.form .err{display:none;font-style:normal;font-size:12.5px;color:#FFB4B4;line-height:1.4}
+.form .invalid .err{display:block}
+.form .invalid input,.form .invalid textarea{border-color:#FF8A8A}
+.form label.consent{display:flex;align-items:flex-start;gap:10px;font-size:13.5px;color:#C9D2DF;cursor:pointer}
+.form .consent input{width:18px;height:18px;margin-top:3px;accent-color:var(--b400);flex:none;padding:0}
+.consent-wrap .err{margin-left:28px}
+.done-msg{display:none;align-items:flex-start;gap:12px;border-radius:14px;background:rgba(80,166,243,.12);border:1px solid rgba(80,166,243,.35);padding:14px 16px;font-size:14.5px;color:#E3ECF8}
+.done-msg svg{flex:none;width:22px;height:22px;stroke:var(--b300);fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.done-msg b{display:block;color:#fff;margin-bottom:2px}
+.form.sent .done-msg{display:flex;animation:vIn 280ms var(--e-enter)}
+.fail-msg{display:none;align-items:flex-start;gap:12px;border-radius:14px;background:rgba(240,98,98,.12);border:1px solid rgba(240,98,98,.4);padding:14px 16px;font-size:14.5px;color:#F6DADA}
+.fail-msg svg{flex:none;width:22px;height:22px;stroke:#F28B8B;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.fail-msg b{display:block;color:#fff;margin-bottom:2px}
+.form.failed .fail-msg{display:flex;animation:vIn 280ms var(--e-enter)}
+.consent .pv{color:var(--b300);text-decoration:underline;text-underline-offset:2px;margin-left:4px}
+footer a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+
+/* 도입 문의 팝업 */
+.modal{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:24px}
+.modal[hidden]{display:none}
+.modal .ov{position:absolute;inset:0;background:rgba(7,18,40,.56);opacity:0;transition:opacity 200ms var(--e-std)}
+.modal .sheet{position:relative;width:min(640px,100%);max-height:calc(100vh - 48px);overflow:auto;background:var(--ink);color:#fff;border-radius:24px;padding:28px 28px 24px;box-shadow:0 40px 100px -30px rgba(0,0,0,.6);opacity:0;transform:translateY(14px) scale(.98);transition:opacity 280ms var(--e-enter),transform 280ms var(--e-enter)}
+.modal.open .ov{opacity:1}
+.modal.open .sheet{opacity:1;transform:none}
+.modal.closing .ov{opacity:0;transition-duration:180ms}
+.modal.closing .sheet{opacity:0;transform:translateY(10px) scale(.98);transition:opacity 180ms var(--e-exit),transform 180ms var(--e-exit)}
+.modal .mh{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-bottom:18px}
+.modal h2{font-size:24px;color:#fff}
+.modal .mh p{font-size:14.5px;color:#B9C3D3;margin-top:6px}
+.modal .x{all:unset;cursor:pointer;flex:none;width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:rgba(255,255,255,.08);transition:background var(--d-small) var(--e-std)}
+.modal .x:hover{background:rgba(255,255,255,.16)}
+.modal .x:focus-visible{outline:2px solid var(--b300)}
+.modal .x svg{width:18px;height:18px;stroke:#fff;stroke-width:2;fill:none;stroke-linecap:round}
+body.lock{overflow:hidden}
+@media (max-width:520px){
+  .modal{padding:0;place-items:stretch}
+  .modal .sheet{width:100%;max-height:none;height:100%;border-radius:0;padding:20px 18px 28px;transform:translateY(24px)}
+}
+@media (prefers-reduced-motion:reduce){.modal .sheet{transform:none!important}}
+
+/* header */
+header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.86);backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid transparent;transition:border-color var(--d-small) var(--e-std)}
+header.scrolled{border-bottom-color:var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:24px}
+.nav .logo img{height:36px}
+@media (max-width:520px){.nav .logo img{height:30px}}
+.nav ul{display:flex;gap:28px;list-style:none;font-size:15px;color:var(--ink-2)}
+.nav ul a{position:relative;padding:6px 0}
+.nav ul a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--b600);transform:scaleX(0);transform-origin:left;transition:transform var(--d-small) var(--e-std)}
+.nav ul a:hover::after{transform:scaleX(1)}
+
+/* buttons: press scale (#27) */
+.btn{display:inline-flex;align-items:center;gap:8px;height:48px;padding:0 22px;border-radius:999px;font:600 16px/1 inherit;font-family:inherit;border:1px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer;transition:transform var(--d-release) var(--e-out),background var(--d-small) var(--e-std),border-color var(--d-small) var(--e-std)}
+.btn:active{transform:scale(.97);transition-duration:var(--d-press)}
+.btn.primary{background:var(--ink);color:#fff;border-color:var(--ink)}
+.btn.primary:hover{background:var(--b900);border-color:var(--b900)}
+.btn.sm{height:40px;padding:0 18px;font-size:14px}
+.arr{transition:transform var(--d-small) var(--e-std)}
+.btn:hover .arr,.go:hover .arr,a.card:hover .arr{transform:translateX(3px)}
+:focus-visible{outline:2px solid var(--b400);outline-offset:3px}
+
+/* reveal: JS가 .js를 붙일 때만 숨김 → JS 실패해도 본문 노출 */
+.js .rv{opacity:0;transform:translateY(14px);transition:opacity var(--d-enter) var(--e-enter),transform var(--d-enter) var(--e-enter);transition-delay:calc(var(--i,0)*var(--stagger))}
+.js .rv.in{opacity:1;transform:none}
+.js .w{display:inline-block;opacity:0;filter:blur(8px);transform:translateY(.25em);transition:opacity 420ms var(--e-enter),filter 420ms var(--e-enter),transform 420ms var(--e-enter);transition-delay:calc(120ms + var(--i)*70ms)}
+.ready .w{opacity:1;filter:none;transform:none}
+.grad-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* hero */
+.hero{padding:var(--s9) 0 var(--s8)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:var(--s8);align-items:center}
+.hero .lead{margin:var(--s5) 0 var(--s6);max-width:31em}
+.cta{display:flex;gap:var(--s3);flex-wrap:wrap}
+.doc{border:1px solid var(--line);border-radius:24px;background:#fff;box-shadow:0 1px 0 rgba(11,18,32,.04),0 28px 64px -28px rgba(8,62,169,.28);overflow:hidden}
+.doc-top{display:flex;align-items:center;gap:8px;padding:14px 18px;border-bottom:1px solid var(--line);font-size:13px;color:var(--ink-3)}
+.doc-top i{width:10px;height:10px;border-radius:50%;background:#E6E9EF}
+.doc-top b{margin-left:8px;color:var(--ink-2);font-weight:600}
+.doc-top .fmt{margin-left:auto;font-size:12px;padding:3px 8px;border-radius:6px;background:var(--b100);color:var(--b900);font-weight:600}
+.doc-body{padding:26px 28px 24px}
+.ln{height:10px;border-radius:5px;background:#EEF1F5;margin:10px 0}
+.ln.t{height:14px;width:58%;background:#DDE3EC;margin-bottom:18px}
+.mark{position:relative}
+.mark::before{content:"";position:absolute;inset:-3px -4px;border-radius:6px;background:rgba(80,166,243,.2);transform:scaleX(0);transform-origin:left;transition:transform 600ms var(--e-fill) 900ms}
+.ready .mark::before{transform:scaleX(1)}
+.suggest{margin-top:22px;border:1px solid #D6E6FB;background:#F6FAFF;border-radius:16px;padding:16px 18px}
+.js .suggest{opacity:0;transform:translateY(10px);transition:opacity var(--d-enter) var(--e-enter) 1500ms,transform var(--d-enter) var(--e-enter) 1500ms}
+.ready .suggest{opacity:1;transform:none}
+.suggest small{font-size:12px;font-weight:650;color:var(--b600)}
+.suggest p{font-size:14.5px;color:var(--ink-2);margin:6px 0 14px;line-height:1.55}
+.suggest del{color:#B4504A;text-decoration-thickness:1.5px}
+.suggest ins{text-decoration:none;color:var(--b900);font-weight:650}
+.sg-row{display:flex;gap:8px;align-items:center}
+.ghost{height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:#fff;font:600 14px/1 inherit;font-family:inherit;color:var(--ink-2)}
+/* Download Ring (#21) */
+.ring-btn{position:relative;height:40px;width:96px;border-radius:999px;border:0;background:var(--ink);color:#fff;font:600 14px/1 inherit;font-family:inherit;cursor:pointer;transition:width 260ms var(--e-std),background 200ms var(--e-std),transform var(--d-release) var(--e-out)}
+.ring-btn:active{transform:scale(.97)}
+.ring-btn .lbl{transition:opacity 120ms var(--e-std)}
+.ring-btn svg{position:absolute;inset:0;margin:auto;width:40px;height:40px;opacity:0;transition:opacity 150ms var(--e-std)}
+.ring-btn .trk{fill:none;stroke:rgba(255,255,255,.18);stroke-width:3}
+.ring-btn .prg{fill:none;stroke:var(--b300);stroke-width:3;stroke-linecap:round;stroke-dasharray:100;stroke-dashoffset:100;transform:rotate(-90deg);transform-origin:50% 50%}
+.ring-btn .chk{fill:none;stroke:#fff;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:24;stroke-dashoffset:24}
+.ring-btn.s1{width:40px}.ring-btn.s1 .lbl{opacity:0}.ring-btn.s1 svg{opacity:1}
+.ring-btn.s2 .prg{transition:stroke-dashoffset 1100ms var(--e-std);stroke-dashoffset:0}
+.ring-btn.s3{background:var(--b600)}.ring-btn.s3 .prg,.ring-btn.s3 .trk{opacity:0}.ring-btn.s3 .chk{transition:stroke-dashoffset 300ms var(--e-pop);stroke-dashoffset:0}
+
+/* 실측 지표 (게시물 4: 숫자와 막대가 함께) */
+.proof{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:var(--s4);margin-top:var(--s8)}
+.pf{border:1px solid var(--line);border-radius:20px;padding:22px 24px;background:#fff}
+.pf small{font-size:13px;color:var(--ink-3)}
+.pf .num{font-size:40px;font-weight:720;letter-spacing:-.03em;line-height:1.1;margin-top:8px}
+.pf .num .u{font-size:20px;font-weight:600;margin-left:2px}
+.pf .cap{font-size:13px;color:var(--ink-3);margin-top:6px}
+.cmp{display:grid;grid-template-columns:auto 1fr 44px;gap:8px 12px;align-items:center;margin-top:12px;font-size:14px;white-space:nowrap}
+.cmp .tr{height:12px;border-radius:6px;background:#EEF1F5;overflow:hidden}
+.cmp .tr i{display:block;height:100%;border-radius:6px;transform:scaleX(0);transform-origin:left;transition:transform var(--d-fill) var(--e-fill);transition-delay:calc(var(--i)*80ms)}
+.cmp .old i{background:#AEB7C4;width:100%}
+.cmp .new i{background:var(--grad);width:26.7%}
+.cmp b{font-weight:650;text-align:right}
+.fill-on .tr i{transform:scaleX(1)}
+
+/* 협력 기관 마키 */
+.logos{padding:var(--s9) 0}
+.logos h2{font-size:clamp(24px,2.6vw,34px)}
+.mq{position:relative;overflow:hidden;margin-top:14px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.mq-track{display:flex;width:max-content;animation:mq var(--dur,46s) linear infinite}
+.mq.rev .mq-track{animation-direction:reverse}
+.mq:hover .mq-track,.mq:focus-within .mq-track{animation-play-state:paused}
+.mq ul{display:flex;list-style:none;gap:18px;padding-right:18px}
+.mq li{flex:none;height:84px;min-width:210px;padding:0 28px;border:1px solid var(--line);border-radius:16px;background:#fff;display:flex;align-items:center;justify-content:center;transition:border-color var(--d-small) var(--e-std)}
+.mq li:hover{border-color:#C9D8F0}
+.mq li img{max-height:38px;max-width:170px;width:auto;object-fit:contain}
+.mq li img.tall{max-height:44px}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* products */
+.prod{display:grid;grid-template-columns:1fr 1fr;gap:var(--s5)}
+.card{border:1px solid var(--line);border-radius:24px;padding:var(--s6);background:#fff;display:flex;flex-direction:column;gap:var(--s4);transition:transform var(--d-release) var(--e-out),border-color var(--d-small) var(--e-std),box-shadow var(--d-small) var(--e-std)}
+a.card:hover{border-color:#C9D8F0;box-shadow:0 18px 40px -28px rgba(8,62,169,.35)}
+a.card:active{transform:scale(.985)}
+.card .tag{font-size:13px;color:var(--ink-3)}
+.card ul{list-style:none;display:grid;gap:10px;font-size:15.5px;color:var(--ink-2)}
+.card li{display:flex;gap:10px}
+.card li::before{content:"";flex:none;width:6px;height:6px;border-radius:50%;background:var(--b400);margin-top:10px}
+.go{margin-top:auto;padding-top:var(--s3);font-weight:600;font-size:15px;color:var(--b900);display:inline-flex;gap:6px;align-items:center}
+.fmts{display:flex;flex-wrap:wrap;gap:6px}
+.fmts span{font-size:12.5px;font-weight:600;padding:4px 9px;border-radius:7px;background:var(--wash);color:var(--ink-2)}
+
+/* LMS */
+.lms{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.lms .eyebrow{color:var(--b300)}
+.lms .lead{color:#B9C5D8}
+.lms-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:var(--s8);align-items:start}
+.feat{display:grid;grid-template-columns:1fr 1fr;gap:28px 32px;margin-top:var(--s7)}
+.feat h3{font-size:17px;color:#fff}
+.feat p{font-size:15px;color:#A9B6CB;margin-top:6px;line-height:1.6}
+.feat .k{display:inline-block;font-size:12px;font-weight:650;color:var(--b300);margin-bottom:6px;letter-spacing:.04em}
+.dash{background:#0E2550;border:1px solid rgba(255,255,255,.09);border-radius:24px;padding:20px;box-shadow:0 40px 80px -40px rgba(0,0,0,.6)}
+.dash-top{display:flex;align-items:center;gap:10px;font-size:13px;color:#A9B6CB;margin-bottom:16px;flex-wrap:wrap}
+.dash-top b{color:#fff;font-weight:650;font-size:15px}
+.chip{font-size:11.5px;font-weight:650;padding:3px 8px;border-radius:6px;background:rgba(80,166,243,.16);color:var(--b300)}
+.chip.ex{margin-left:auto;background:rgba(255,255,255,.08);color:#C9D3E3}
+.tabs{display:flex;gap:6px;margin-bottom:14px;flex-wrap:wrap}
+.tabs span{font-size:12.5px;padding:6px 10px;border-radius:8px;color:#A9B6CB;background:rgba(255,255,255,.04)}
+.tabs span.on{background:#fff;color:var(--ink);font-weight:650}
+.tiles{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+.tile{background:#fff;color:var(--ink);border-radius:16px;padding:16px}
+.tile h4{font-size:13px;font-weight:650;color:var(--ink-2);display:flex;justify-content:space-between;gap:8px}
+.tile h4 em{font-style:normal;font-weight:500;color:var(--ink-3);font-size:12px}
+.t-ring{grid-column:span 2}.t-bars{grid-column:span 4}.t-prog{grid-column:span 3}.t-list{grid-column:span 3}
+.ringv{display:flex;align-items:center;justify-content:center;margin-top:10px;position:relative}
+.ringv svg{width:112px;height:112px}
+.ringv .bg{fill:none;stroke:#EEF1F5;stroke-width:10}
+.ringv .fg{fill:none;stroke:url(#lg);stroke-width:10;stroke-linecap:round;stroke-dasharray:100;stroke-dashoffset:100;transform:rotate(-90deg);transform-origin:50% 50%;transition:stroke-dashoffset var(--d-fill) var(--e-fill)}
+.fill-on .ringv .fg{stroke-dashoffset:var(--off,22)}
+.ringv .c{position:absolute;text-align:center;font-size:12px;color:var(--ink-3);line-height:1.3}
+.ringv .c b{display:block;font-size:15px;color:var(--ink)}
+.bars{display:flex;align-items:flex-end;gap:10px;height:128px;margin-top:14px;padding-bottom:20px;position:relative;border-bottom:1px solid var(--line)}
+.bars div{flex:1;position:relative;height:100%;display:flex;align-items:flex-end}
+.bars i{display:block;width:100%;border-radius:6px 6px 2px 2px;background:#C9DBF4;height:var(--h);transform:scaleY(0);transform-origin:bottom;transition:transform var(--d-fill) var(--e-fill);transition-delay:calc(var(--i)*80ms)}
+.bars .now i{background:var(--grad)}
+.bars span{position:absolute;bottom:-20px;left:0;right:0;text-align:center;font-size:11px;color:var(--ink-3)}
+.fill-on .bars i{transform:scaleY(1)}
+.prog{display:grid;gap:12px;margin-top:12px}
+.prog div{display:grid;grid-template-columns:52px 1fr;gap:10px;align-items:center;font-size:12.5px;color:var(--ink-2)}
+.prog .tr{height:8px;border-radius:4px;background:#EEF1F5;overflow:hidden}
+.prog .tr i{display:block;height:100%;width:var(--w);background:var(--b600);border-radius:4px;transform:scaleX(0);transform-origin:left;transition:transform var(--d-fill) var(--e-fill);transition-delay:calc(300ms + var(--i)*80ms)}
+.fill-on .prog .tr i{transform:scaleX(1)}
+.chk-list{list-style:none;margin-top:10px;display:grid;gap:9px;font-size:13px;color:var(--ink-2)}
+.chk-list li{display:flex;gap:9px;align-items:center}
+.chk-list .bx{flex:none;width:18px;height:18px;border-radius:5px;border:1.5px solid #C7CFDB;display:grid;place-items:center;transition:background var(--d-small) var(--e-std),border-color var(--d-small) var(--e-std);transition-delay:calc(600ms + var(--i)*120ms)}
+.chk-list .bx svg{width:12px;height:12px;stroke:#fff;stroke-width:2.4;fill:none;stroke-dasharray:14;stroke-dashoffset:14;transition:stroke-dashoffset 200ms var(--e-std);transition-delay:calc(700ms + var(--i)*120ms)}
+.chk-list .tx{position:relative;transition:color var(--d-small) var(--e-std);transition-delay:calc(700ms + var(--i)*120ms)}
+.chk-list .tx::after{content:"";position:absolute;left:0;right:0;top:52%;height:1.5px;background:var(--ink-3);transform:scaleX(0);transform-origin:left;transition:transform 260ms var(--e-std);transition-delay:calc(760ms + var(--i)*120ms)}
+.fill-on .chk-list .done .bx{background:var(--b600);border-color:var(--b600)}
+.fill-on .chk-list .done .bx svg{stroke-dashoffset:0}
+.fill-on .chk-list .done .tx{color:var(--ink-3)}
+.fill-on .chk-list .done .tx::after{transform:scaleX(1)}
+.roles{display:flex;flex-wrap:wrap;gap:8px;margin-top:var(--s6)}
+.roles span{font-size:13.5px;padding:8px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.16);color:#DCE4F1}
+
+/* AX + 교육 */
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:var(--s5)}
+.duo .card{padding:0;overflow:hidden}
+.duo .card .pic{aspect-ratio:16/10;overflow:hidden;background:var(--wash)}
+.duo .card .pic img{width:100%;height:100%;object-fit:cover;transition:transform 600ms var(--e-std)}
+.duo a.card:hover .pic img{transform:scale(1.02)}
+.duo .card .body{padding:var(--s6);display:flex;flex-direction:column;gap:12px;flex:1}
+
+/* 인증 */
+.iso{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--s4)}
+.cert{border:1px solid var(--line);border-radius:20px;background:#fff;overflow:hidden;display:flex;flex-direction:column;transition:transform var(--d-release) var(--e-out),box-shadow var(--d-small) var(--e-std)}
+.cert:hover{box-shadow:0 18px 40px -28px rgba(8,62,169,.35)}
+.cert .thumb{background:#F3F5F8;padding:18px 18px 0;height:210px;overflow:hidden;border-bottom:1px solid var(--line)}
+.cert .thumb img{border-radius:6px 6px 0 0;box-shadow:0 6px 18px -8px rgba(11,18,32,.25)}
+.cert .info{padding:18px 20px 20px}
+.cert .std{font-size:20px;font-weight:720;letter-spacing:-.02em}
+.cert .nm{font-size:14px;color:var(--ink-2);margin-top:2px}
+.cert dl{margin-top:12px;font-size:12.5px;color:var(--ink-3);display:grid;grid-template-columns:auto 1fr;gap:3px 10px}
+.cert dd{color:var(--ink-2)}
+.body-row{display:flex;align-items:center;gap:20px;flex-wrap:wrap;margin-top:var(--s5);padding:18px 22px;border:1px solid var(--line);border-radius:16px;background:#fff;font-size:14px;color:var(--ink-2)}
+.body-row img{height:54px;width:auto}
+.body-row .sp{flex:1;min-width:240px}
+.cred{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s4);margin-top:var(--s7)}
+.cr{border:1px solid var(--line);border-radius:20px;background:#fff;padding:22px 24px;display:flex;flex-direction:column;gap:8px}
+.cr .mk{height:46px;display:flex;align-items:center}
+.cr .mk img{max-height:46px;width:auto;max-width:100%}
+.cr .mk img.wm{height:30px}
+.cr .mk .tx{font-size:13px;font-weight:700;letter-spacing:.02em;color:var(--b900);border:1.5px solid var(--b900);border-radius:8px;padding:6px 10px}
+.cr h3{font-size:17px}
+.cr p{font-size:14px;color:var(--ink-2);line-height:1.6}
+.cr small{font-size:12.5px;color:var(--ink-3)}
+
+/* 연혁: 스크롤 진행선 (게시물 5) */
+.hist{display:grid;grid-template-columns:.85fr 1.15fr;gap:var(--s8)}
+.hist .stick{position:sticky;top:110px;align-self:start}
+.facts{margin-top:var(--s6);display:grid;grid-template-columns:auto 1fr;gap:10px 18px;font-size:14.5px}
+.facts dt{color:var(--ink-3)}
+.facts dd{color:var(--ink)}
+.motto{margin-top:var(--s6);padding:20px 22px;border-left:3px solid var(--b600);background:var(--wash);border-radius:0 12px 12px 0;font-size:15.5px;color:var(--ink-2)}
+.motto small{display:block;font-size:12.5px;color:var(--ink-3);margin-bottom:4px}
+.vision{margin-top:var(--s6);padding:26px 26px 24px;border-radius:20px;background:linear-gradient(150deg,#EEF4FD 0%,#F7F9FC 70%);border:1px solid #E1E9F5;position:relative;overflow:hidden}
+.vision::after{content:"";position:absolute;right:-40px;top:-40px;width:140px;height:140px;border-radius:50%;background:radial-gradient(circle,rgba(80,166,243,.22),rgba(80,166,243,0) 70%)}
+.vision small{display:inline-block;font-size:12.5px;font-weight:650;letter-spacing:.08em;color:var(--b600);margin-bottom:10px}
+.vision .vh{font-size:clamp(26px,2.6vw,34px);font-weight:760;line-height:1.3;letter-spacing:-.03em;color:var(--ink);word-break:keep-all}
+.vision .vh em{font-style:normal;background:linear-gradient(90deg,var(--b900),var(--b400));-webkit-background-clip:text;background-clip:text;color:transparent;position:relative}
+.vision .vh em::after{content:"";position:absolute;left:0;right:0;bottom:.06em;height:.14em;border-radius:2px;background:rgba(80,166,243,.28);transform:scaleX(0);transform-origin:left;transition:transform 600ms var(--e-std) 300ms}
+.vision.in .vh em::after{transform:none}
+.vision .vs{margin-top:12px;font-size:15px;color:var(--ink-2);line-height:1.7}
+.foot-slogan{font-weight:650;color:var(--ink-2);margin-bottom:6px}
+.rail{position:relative;padding-left:40px}
+.rail::before{content:"";position:absolute;left:11px;top:10px;bottom:10px;width:2px;background:var(--line)}
+.rail .fill{position:absolute;left:11px;top:10px;width:2px;height:calc(100% - 20px);background:var(--grad);transform-origin:top;transform:scaleY(var(--p,0))}
+.it{position:relative;padding-bottom:36px}
+.it:last-child{padding-bottom:0}
+.it::before{content:"";position:absolute;left:-35px;top:7px;width:12px;height:12px;border-radius:50%;background:#fff;border:2px solid #C7CFDB;transition:border-color var(--d-small) var(--e-std),transform var(--d-pop) var(--e-pop)}
+.it.on::before{border-color:var(--b600);transform:scale(1.25)}
+.it time{font-size:13px;font-weight:650;color:var(--ink-3)}
+.it ul{list-style:none;margin-top:4px;display:grid;gap:4px}
+.it li{font-size:16px;color:var(--ink-3);transition:color var(--d-small) var(--e-std)}
+.it.on li{color:var(--ink)}
+
+/* 문의 */
+.contact{background:var(--ink);color:#fff;border-radius:32px;padding:var(--s9) var(--s8);display:grid;grid-template-columns:1fr 1fr;gap:var(--s8);position:relative;overflow:hidden}
+.contact h2{color:#fff;font-size:clamp(28px,3vw,40px);word-break:keep-all}
+.contact .lead{color:#B9C3D3;margin-top:var(--s4)}
+.steps{display:flex;gap:10px;flex-wrap:wrap;margin-top:var(--s6);counter-reset:s}
+.steps span{counter-increment:s;font-size:14px;padding:8px 14px 8px 10px;border-radius:999px;background:rgba(255,255,255,.08);color:#DCE4F1}
+.steps span::before{content:counter(s);display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;background:#fff;color:var(--ink);font-size:12px;font-weight:700;margin-right:8px}
+.cinfo{margin-top:var(--s6);display:grid;grid-template-columns:auto 1fr;gap:8px 18px;font-size:15px}
+.cinfo dt{color:#8C97A8}
+.form{display:grid;gap:12px;align-content:start}
+.form label{font-size:13px;color:#A9B3C3;display:grid;gap:6px}
+.form input,.form textarea,.form select{font:inherit;font-size:15px;color:#fff;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:12px 14px;transition:border-color var(--d-small) var(--e-std)}
+.form input:focus,.form textarea:focus,.form select:focus{outline:none;border-color:var(--b300)}
+.form textarea{min-height:110px;resize:vertical}
+.form .row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.form .row2>*{min-width:0}.form input:not([type=checkbox]),.form textarea,.form select{width:100%;min-width:0;box-sizing:border-box}
+/* Paper Plane (#09) */
+.plane{position:relative;overflow:hidden;background:#fff;color:var(--ink);border-color:#fff;justify-self:start}
+.plane svg{width:18px;height:18px;transition:transform 400ms var(--e-exit),opacity 400ms var(--e-exit)}
+.plane .t1{transition:opacity 200ms var(--e-std),transform 200ms var(--e-std)}
+.plane.flying{background:#D9E8FB}
+.plane.flying svg{transform:translate(60px,-40px) rotate(-12deg);opacity:0}
+.plane.flying .t1{opacity:.55}
+footer{padding:var(--s7) 0 var(--s8);font-size:13.5px;color:var(--ink-3)}
+footer .row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:var(--s5)}
+footer img{height:22px;margin-bottom:12px}
+footer p{line-height:1.8}
+
+@media (max-width:960px){
+  .nav ul{display:none}
+  section{padding:var(--s9) 0}
+  .hero{padding:var(--s7) 0}
+  .hero-grid,.prod,.lms-grid,.duo,.hist,.contact{grid-template-columns:1fr}
+  .proof{grid-template-columns:1fr}
+  .iso{grid-template-columns:1fr 1fr}
+  .cred{grid-template-columns:1fr}
+  .feat{grid-template-columns:1fr}
+  .tiles{grid-template-columns:1fr 1fr}
+  .t-ring{grid-column:span 1}.t-bars,.t-prog,.t-list{grid-column:span 2}
+  .hist .stick{position:static}
+  .contact{padding:var(--s7) var(--s5);border-radius:24px}
+  .mq li{height:68px;min-width:160px;padding:0 20px}
+  .mq li img{max-height:30px;max-width:130px}
+}
+@media (max-width:520px){
+  .iso{grid-template-columns:1fr 1fr;gap:10px}.cert .thumb{height:120px;padding:10px 10px 0}.cert .info{padding:12px}.cert .std{font-size:16px}.cert dl{grid-template-columns:1fr;font-size:11.5px}
+  .form .row2{grid-template-columns:1fr}
+  .t-ring{grid-column:span 2}
+}
+/* 모션 줄이기 */
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{transition-duration:1ms!important;transition-delay:0ms!important;animation:none!important;scroll-behavior:auto!important}
+  .js .rv,.js .w,.js .suggest{opacity:1!important;transform:none!important;filter:none!important}
+  .bars i,.tr i,.mark::before{transform:none!important}
+  .ringv .fg{stroke-dashoffset:var(--off,22)!important}
+  .rail .fill{transform:scaleY(1)!important}
+  .mq{-webkit-mask-image:none;mask-image:none}
+  .mq-track{width:auto}
+  .mq ul{flex-wrap:wrap;justify-content:center;padding:0}
+  .mq ul[aria-hidden]{display:none}
+}
+</style>
 </head>
 <body>
-<p><a href="/main/?v=20260705-flow-order&root=1">EDU ONEQ로 이동합니다.</a></p>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#083EA9"/><stop offset="1" stop-color="#50A6F3"/></linearGradient></defs></svg>
+<header id="hd">
+  <div class="wrap nav">
+    <a class="logo" href="#" aria-label="에듀원큐 홈"><img src="/home-assets/logo.svg" alt="EDU ONEQ 에듀원큐"></a>
+    <ul>
+      <li><a href="#products">제품</a></li>
+      <li><a href="#lms">LMS</a></li>
+      <li><a href="#ax">기업 AX·교육</a></li>
+      <li><a href="#certs">인증</a></li>
+      <li><a href="#company">회사</a></li>
+    </ul>
+    <a class="btn primary sm" href="#contact" id="open-modal" data-modal aria-haspopup="dialog">도입 문의</a>
+  </div>
+</header>
+
+<main>
+<!-- 히어로 -->
+<div class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <p class="eyebrow rv" style="--i:0">EDU ONEQ · 학교와 교육기관의 AI</p>
+        <h1 style="margin-top:18px" aria-label="교육 현장의 반복 업무를 한 번에 줄입니다.">
+          <span class="w" style="--i:0">교육</span> <span class="w" style="--i:1">현장의</span><br><span class="w" style="--i:2">반복</span> <span class="w" style="--i:3">업무를</span><br>
+          <span class="w grad-text" style="--i:4">한 번에</span> <span class="w" style="--i:5">줄입니다.</span>
+        </h1>
+        <p class="lead rv" style="--i:6">Docs-ONEQ는 HWP 공문을 서식 그대로 편집합니다. AIBU는 생활기록부로 진로를 설계하고 에듀원큐 LMS는 출결부터 수료까지 관리합니다.</p>
+        <div class="cta rv" style="--i:7">
+          <a class="btn primary" href="#contact" data-modal aria-haspopup="dialog">도입 문의 <span class="arr">→</span></a>
+          <a class="btn" href="#products">제품 보기</a>
+        </div>
+      </div>
+      <div class="doc rv" style="--i:4" role="img" aria-label="Docs-ONEQ 편집 화면. AI가 공문 문장 수정안을 제안하고 사용자가 반영 버튼을 누른다.">
+        <div class="doc-top"><i></i><i></i><i></i><b>운영계획(안).hwpx</b><span class="fmt">HWPX</span></div>
+        <div class="doc-body">
+          <div class="ln t"></div>
+          <div class="ln" style="width:94%"></div>
+          <div class="ln" style="width:88%"></div>
+          <div class="ln mark" style="width:71%"></div>
+          <div class="ln" style="width:90%"></div>
+          <div class="ln" style="width:56%"></div>
+          <div class="suggest">
+            <small>수정안 · 공문 문체</small>
+            <p><del>진행할 예정임.</del> → <ins>진행하고자 합니다.</ins></p>
+            <div class="sg-row">
+              <button class="ring-btn" id="ring" type="button"><span class="lbl">승인</span>
+                <svg viewBox="0 0 40 40" aria-hidden="true"><circle class="trk" cx="20" cy="20" r="15.9" pathLength="100"/><circle class="prg" cx="20" cy="20" r="15.9" pathLength="100"/><path class="chk" d="M13.5 20.5l4.3 4.2 8.7-9" pathLength="24"/></svg>
+              </button>
+              <button class="ghost" type="button">거부</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="proof" id="proof">
+      <div class="pf rv" style="--i:0">
+        <small>문서 1건 처리 시간</small>
+        <div class="cmp">
+          <span class="muted">기존 방식</span><div class="tr old"><i style="--i:0"></i></div><b>30분</b>
+          <span><strong>Docs-ONEQ</strong></span><div class="tr new"><i style="--i:1"></i></div><b>8분</b>
+        </div>
+        <p class="cap">기관 PoC 실측, 검토 시간 포함</p>
+      </div>
+      <div class="pf rv" style="--i:1">
+        <small>처리 시간 평균 절감</small>
+        <div class="num"><span class="cnt" data-to="73" data-dec="0">73</span><span class="u">%</span></div>
+        <p class="cap">기관 PoC 실측</p>
+      </div>
+      <div class="pf rv" style="--i:2">
+        <small>문서 텍스트 추출 정확도</small>
+        <div class="num"><span class="cnt" data-to="99.85" data-dec="2">99.85</span><span class="u">%</span></div>
+        <p class="cap">OCR·VLM 엔진 벤치마크, 기존 82%</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 협력 기관 -->
+<div class="logos wash" aria-labelledby="lg-h">
+  <div class="wrap" style="margin-bottom:28px">
+    <p class="eyebrow">PARTNERS</p>
+    <h2 id="lg-h" style="margin-top:10px">함께 일한 기관과 기업</h2>
+  </div>
+  <div id="mqs"></div>
+</div>
+
+<!-- 제품 -->
+<section id="products">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow rv">PRODUCTS</p>
+      <h2 class="rv" style="--i:1">문서, 진로, 학습 관리.<br>세 가지 제품을 만듭니다.</h2>
+    </div>
+    <div class="prod">
+      <a class="card rv" style="--i:0" href="https://docsoneq.com/">
+        <span class="tag">독스원큐 · docsoneq.com</span>
+        <h3>Docs-ONEQ</h3>
+        <p class="muted">공공·교육기관의 행정문서를 원본 파일 그대로 고칩니다. 변경 내용은 사용자가 승인해야 반영되고 원본 서식은 유지됩니다.</p>
+        <div class="fmts"><span>HWP·HWPX</span><span>DOCX</span><span>XLSX</span><span>PPTX</span><span>PDF</span></div>
+        <ul>
+          <li>HWP·PDF·DOCX·XLS 무손실 변환과 실시간 AI 편집</li>
+          <li>예산표 합계 오류와 앞뒤 모순 검증</li>
+          <li>온프레미스·폐쇄망 설치, 문서 외부 전송 0건</li>
+        </ul>
+        <span class="go">Docs-ONEQ 열기 <span class="arr">→</span></span>
+      </a>
+      <div class="card rv" style="--i:1">
+        <span class="tag">아이부 · 생활기록부 진로 설계</span>
+        <h3>AIBU</h3>
+        <p class="muted">학교생활기록부 데이터를 분석해 학생의 진로와 전공 설계를 돕습니다. 학생, 학부모, 교사의 진로·진학 상담에 씁니다.</p>
+        <ul>
+          <li>교과·활동·세특 기록 정리</li>
+          <li>전공·계열 적합도 진단</li>
+          <li>목표 대학·전형별 보완 전략</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LMS -->
+<section id="lms" class="lms">
+  <div class="wrap">
+    <div class="lms-head">
+      <div>
+        <p class="eyebrow rv">학교·교육기관 LMS</p>
+        <h2 class="rv" style="--i:1;margin-top:12px">에듀원큐 LMS</h2>
+      </div>
+      <div>
+        <p class="lead rv" style="--i:2">학생은 시간표와 공지, 수행평가를 한 화면에서 봅니다. 교사와 운영자는 출결과 수료를 관리하고 기관 담당자는 결과 보고를 받습니다.</p>
+        <div class="roles rv" style="--i:3"><span>학생</span><span>교사·강사</span><span>운영자</span><span>기관 관리자</span></div>
+      </div>
+    </div>
+
+    <div class="lms-switch rv" style="--i:2" role="tablist" aria-label="LMS 화면 선택">
+      <button role="tab" id="tab-stu" aria-selected="true" aria-controls="app" data-pane="app">학생·교사 화면</button>
+      <button role="tab" id="tab-adm" aria-selected="false" aria-controls="adm" data-pane="adm" tabindex="-1">관리자 대시보드</button>
+      <span class="ind" aria-hidden="true"></span>
+    </div>
+    <div class="app rv" style="--i:2" id="app" role="tabpanel" aria-labelledby="tab-stu" aria-label="에듀원큐 LMS 학생 화면">
+      <aside class="app-side">
+        <div class="app-brand"><img src="/home-assets/symbol.svg" alt=""><b>에듀원큐 LMS</b></div>
+        <p class="grp">학습</p>
+        <button class="mi on" data-v="home"><svg viewBox="0 0 24 24"><path d="M4 11l8-6 8 6v8a1 1 0 0 1-1 1h-4v-5h-6v5H5a1 1 0 0 1-1-1z"/></svg>학생 홈</button>
+        <button class="mi" data-v="tt"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg>시간표</button>
+        <button class="mi" data-v="task"><svg viewBox="0 0 24 24"><rect x="6" y="4" width="12" height="16" rx="2"/><path d="M9 9h6M9 13h6M9 17h3"/></svg>수행평가</button>
+        <span class="mi dim"><svg viewBox="0 0 24 24"><path d="M4 6h7v13H4zM13 6h7v13h-7z"/></svg>내 수업</span>
+        <p class="grp">학교생활</p>
+        <button class="mi" data-v="notice"><svg viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15zM10 20h4"/></svg>학교 공지</button>
+        <span class="mi dim"><svg viewBox="0 0 24 24"><path d="M4 20V9l8-5 8 5v11M9 20v-6h6v6"/></svg>학교생활</span>
+        <div class="me"><span class="av">학</span><div><b>학생</b><small>1학년 3반</small></div></div>
+      </aside>
+      <div class="app-main">
+        <div class="app-top"><span class="crumb" id="crumb">학습 · 학생 홈</span></div>
+        <div class="app-body">
+          <!-- 학생 홈 -->
+          <div class="view on" data-view="home">
+            <p class="meta">OO고등학교 · 1학년 3반</p>
+            <div class="hello"><h3>안녕하세요, 학생님</h3><span class="date">11월 23일 월요일</span></div>
+            <div class="next"><div><small>다음 수업</small><b>영어</b><span>4교시 · 11:40 · 영어실</span></div><span class="pill">수업 보기 →</span></div>
+            <div class="cols">
+              <div class="box tt-mini">
+                <div class="bh"><b>주간 시간표</b><em>11.23 ~ 11.27</em></div>
+                <div class="tt" id="tt-mini"></div>
+              </div>
+              <div class="stack">
+                <div class="box">
+                  <div class="bh"><b>수행평가</b><em>미제출 3건</em></div>
+                  <ul class="tasks">
+                    <li><div><b>에너지 전환 탐구 보고서</b><small>통합과학</small></div><span class="dd hot">D-1</span></li>
+                    <li><div><b>미래의 나에게 쓰는 영어 편지</b><small>영어</small></div><span class="dd">D-3</span></li>
+                    <li><div><b>함수 그래프 문제 풀이</b><small>수학</small></div><span class="dd">D-7</span></li>
+                  </ul>
+                  <div class="sub"><span>제출 현황</span><b>2 / 5건</b></div>
+                  <div class="bar"><i style="--w:40%"></i></div>
+                </div>
+                <div class="box">
+                  <div class="bh"><b>학교 공지</b><em>읽지 않음 4건</em></div>
+                  <ul class="nts small">
+                    <li><b>2학기 기말고사 시험 범위 안내<i class="dot"></i></b><time>11.23</time></li>
+                    <li><b>도서관 운영 시간 변경 안내<i class="dot"></i></b><time>11.20</time></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- 시간표 -->
+          <div class="view" data-view="tt">
+            <div class="hello"><h3>시간표</h3><span class="date">1학년 3반 · 11.23 ~ 11.27</span></div>
+            <div class="box"><div class="tt big" id="tt-big"></div></div>
+          </div>
+          <!-- 수행평가 -->
+          <div class="view" data-view="task">
+            <div class="hello"><h3>수행평가</h3><span class="date">제출 2 / 5건</span></div>
+            <div class="box">
+              <ul class="tasks lg">
+                <li><div><b>에너지 전환 탐구 보고서</b><small>통합과학 · 보고서</small></div><span class="dd hot">D-1</span></li>
+                <li><div><b>미래의 나에게 쓰는 영어 편지</b><small>영어 · 글쓰기</small></div><span class="dd">D-3</span></li>
+                <li><div><b>함수 그래프 문제 풀이</b><small>수학 · 문제 풀이</small></div><span class="dd">D-7</span></li>
+                <li class="done"><div><b>우리 지역 역사 탐방 기록</b><small>한국사 · 제출 완료</small></div><span class="dd ok">제출</span></li>
+                <li class="done"><div><b>정물 수채화</b><small>미술 · 제출 완료</small></div><span class="dd ok">제출</span></li>
+              </ul>
+            </div>
+          </div>
+          <!-- 학교 공지 -->
+          <div class="view" data-view="notice">
+            <div class="hello"><h3>학교 공지</h3><span class="date">학교 일정과 생활 소식</span></div>
+            <div class="box">
+              <div class="seg"><span class="on">전체</span><span>학사</span><span>생활</span><span>행사</span></div>
+              <ul class="nts">
+                <li><div><b>2학기 기말고사 시험 범위 안내<i class="dot"></i></b><small>중요 공지</small></div><time>11.23</time></li>
+                <li><div><b>도서관 운영 시간 변경 안내<i class="dot"></i></b><small>생활</small></div><time>11.20</time></li>
+                <li><div><b>진로 체험 프로그램 참가 신청<i class="dot"></i></b><small>행사</small></div><time>11.19</time></li>
+                <li><div><b>동절기 안전 수칙 안내<i class="dot"></i></b><small>생활</small></div><time>11.16</time></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="app adm" id="adm" role="tabpanel" aria-labelledby="tab-adm" hidden>
+      <aside class="app-side">
+        <div class="app-brand"><img src="/home-assets/symbol.svg" alt=""><b>에듀원큐 LMS</b></div>
+        <p class="grp">운영</p>
+        <span class="mi on"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg>운영 대시보드</span>
+        <span class="mi"><svg viewBox="0 0 24 24"><path d="M5 12l4 4 10-10"/></svg>출석·수료</span>
+        <span class="mi"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg>회차·자료</span>
+        <span class="mi"><svg viewBox="0 0 24 24"><circle cx="9" cy="9" r="3"/><circle cx="17" cy="10" r="2.5"/><path d="M3 19c.8-3 3-4.5 6-4.5s5.2 1.5 6 4.5M15 15.5c2.6 0 4.5 1.2 5 3.5"/></svg>과제·피드백</span>
+        <p class="grp">기관</p>
+        <span class="mi"><svg viewBox="0 0 24 24"><path d="M5 19V9M10 19V5M15 19v-7M20 19v-4"/></svg>성과·보고</span>
+        <span class="mi"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/></svg>승인·기록</span>
+        <div class="me"><span class="av">운</span><div><b>운영자</b><small>OO고등학교</small></div></div>
+      </aside>
+      <div class="app-main">
+        <div class="app-top"><span class="crumb">운영 · 운영 대시보드</span></div>
+        <div class="app-body">
+          <p class="meta">OO고등학교 · 1학년 3반 · 진로 프로그램</p>
+          <div class="hello"><h3>운영 대시보드</h3><span class="date">5회차 진행 중 · 전체 8회차</span></div>
+          <div class="kpis">
+            <div class="kpi"><small>오늘 출석</small><div class="kr"><svg viewBox="0 0 44 44"><circle class="bg" cx="22" cy="22" r="18" pathLength="100"/><circle class="fg" cx="22" cy="22" r="18" pathLength="100" style="--v:93"/></svg><b>93<em>%</em></b></div><span>출석 창 열림 · 교육장 반경 확인</span></div>
+            <div class="kpi"><small>수료 기준 충족</small><div class="kr"><svg viewBox="0 0 44 44"><circle class="bg" cx="22" cy="22" r="18" pathLength="100"/><circle class="fg" cx="22" cy="22" r="18" pathLength="100" style="--v:86"/></svg><b>86<em>%</em></b></div><span>8회 중 6회 이상 출석</span></div>
+            <div class="kpi"><small>과제 제출</small><div class="kr"><svg viewBox="0 0 44 44"><circle class="bg" cx="22" cy="22" r="18" pathLength="100"/><circle class="fg" cx="22" cy="22" r="18" pathLength="100" style="--v:75"/></svg><b>6<em>/8팀</em></b></div><span>피드백 대기 2건</span></div>
+            <div class="kpi"><small>승인 대기</small><div class="kr num"><b>3<em>건</em></b></div><span>AI 요약 초안 2 · 출석 정정 1</span></div>
+          </div>
+          <div class="cols adm-cols">
+            <div class="box">
+              <div class="bh"><b>회차별 출석률</b><em>1~8회차</em></div>
+              <div class="vbars">
+                <div><i style="--h:96%;--i:0"></i><span>1</span></div>
+                <div><i style="--h:93%;--i:1"></i><span>2</span></div>
+                <div><i style="--h:89%;--i:2"></i><span>3</span></div>
+                <div><i style="--h:91%;--i:3"></i><span>4</span></div>
+                <div class="now"><i style="--h:93%;--i:4"></i><span>5</span></div>
+                <div class="todo"><i style="--h:4%;--i:5"></i><span>6</span></div>
+                <div class="todo"><i style="--h:4%;--i:6"></i><span>7</span></div>
+                <div class="todo"><i style="--h:4%;--i:7"></i><span>8</span></div>
+              </div>
+              <div class="bh" style="margin-top:16px"><b>회차 관리</b><em>자료 · AI 요약</em></div>
+              <ul class="sess">
+                <li><span class="no">4</span><div><b>자료 공개 · 요약 게시</b><small>담당 교사 승인 완료</small></div><span class="st ok">게시</span></li>
+                <li><span class="no">5</span><div><b>AI 요약 초안 검수</b><small>승인 전에는 학생에게 보이지 않음</small></div><span class="st wait">검수 대기</span></li>
+                <li><span class="no">6</span><div><b>출석 창 시간 설정</b><small>교육장 반경 기준</small></div><span class="st">설정 필요</span></li>
+              </ul>
+            </div>
+            <div class="stack">
+              <div class="box">
+                <div class="bh"><b>팀 과제와 피드백</b><em>마일스톤 진행률</em></div>
+                <div class="hbars">
+                  <div><span>1팀</span><span class="tr"><i style="--w:88%;--i:0"></i></span><em>피드백 완료</em></div>
+                  <div><span>2팀</span><span class="tr"><i style="--w:72%;--i:1"></i></span><em>수정 요청</em></div>
+                  <div><span>3팀</span><span class="tr"><i style="--w:64%;--i:2"></i></span><em>피드백 대기</em></div>
+                  <div><span>4팀</span><span class="tr"><i style="--w:51%;--i:3"></i></span><em>피드백 대기</em></div>
+                </div>
+              </div>
+              <div class="box">
+                <div class="bh"><b>기관 보고</b><em>비식별 집계</em></div>
+                <div class="rep"><div><b>운영 보고 v2</b><small>출석·수료·회차 성과 · 개인 정보 제외</small></div><span class="st ok">승인 후 공유</span></div>
+              </div>
+              <div class="box">
+                <div class="bh"><b>승인·감사 기록</b><em>최근 3건</em></div>
+                <ul class="log">
+                  <li><i></i><div><b>출석 수동 정정</b><small>사유: 현장 확인 · 운영자 승인</small></div><time>10:42</time></li>
+                  <li><i></i><div><b>4회차 AI 요약 게시</b><small>담당 교사 승인</small></div><time>09:15</time></li>
+                  <li><i></i><div><b>운영 보고 v2 공유</b><small>기관 관리자에게 공유</small></div><time>어제</time></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="feat">
+      <div class="rv" style="--i:0"><span class="k">시간표</span><h3>다음 수업과 주간 시간표</h3><p>오늘 남은 수업과 교실 위치, 한 주 시간표를 첫 화면에서 봅니다.</p></div>
+      <div class="rv" style="--i:1"><span class="k">수행평가</span><h3>마감 순 과제와 제출 현황</h3><p>마감이 가까운 과제부터 보여 주고 몇 건을 냈는지 함께 표시합니다.</p></div>
+      <div class="rv" style="--i:2"><span class="k">공지</span><h3>학사·생활·행사별 공지</h3><p>공지를 종류별로 나누고 아직 읽지 않은 공지에 표시를 남깁니다.</p></div>
+      <div class="rv" style="--i:3"><span class="k">출결</span><h3>교육장 반경 안에서만 출석</h3><p>운영자가 출석 창을 열면 정해진 시간과 위치 안에서만 기록됩니다. 위치 좌표는 저장하지 않습니다.</p></div>
+      <div class="rv" style="--i:4"><span class="k">수료·보고</span><h3>회차별 출석과 기관 보고</h3><p>기관이 정한 수료 기준으로 수료를 관리하고 기관에는 개인을 알아볼 수 없는 결과만 보냅니다.</p></div>
+      <div class="rv" style="--i:5"><span class="k">기록</span><h3>사람이 승인하는 AI 초안</h3><p>AI 초안은 담당자가 승인해야 쓰입니다. 출석을 손으로 고치면 사유가 함께 기록됩니다.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 기업 AX · 교육 -->
+<section id="ax">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow rv">AX · EDUCATION</p>
+      <h2 class="rv" style="--i:1">기업의 업무 시스템을 만들고<br>현장에서 AI를 가르칩니다.</h2>
+    </div>
+    <div class="duo">
+      <a class="card rv" style="--i:0" href="#contact">
+        <div class="pic"><img src="/home-assets/img/eduoneq-os.jpg" alt="EDUONEQ OS 업무 대시보드 화면" loading="lazy"></div>
+        <div class="body">
+          <span class="tag">기업 AX</span>
+          <h3>반복 업무 하나부터 AI로 바꿉니다</h3>
+          <p class="muted">문서·자료 정리, 접수와 배정, 프로젝트 관리, 검토·승인 단계를 회사가 쓰는 도구에 맞춰 만듭니다. 작은 범위로 먼저 만들어 현장에서 써 본 뒤 넓힙니다.</p>
+          <span class="go">기업 AX 상담 <span class="arr">→</span></span>
+        </div>
+      </a>
+      <a class="card rv" style="--i:1" href="#contact">
+        <div class="pic"><div class="edu-vis" aria-hidden="true"><div class="pn"><b>교육 프로그램 구성</b>
+            <div class="pr"><span class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8M12 17v4"/></svg></span><div><strong>AI로 웹·앱 만들기</strong><div class="st"><i class="on">개념</i><i class="on">실습</i><i>결과물 발표</i></div></div></div>
+            <div class="pr"><span class="ic"><svg viewBox="0 0 24 24"><path d="M5 19V5h10l4 4v10z"/><path d="M9 12h6M9 16h4"/></svg></span><div><strong>자기주도 학습과 진로 설계</strong><div class="st"><i class="on">개념</i><i>실습</i><i>결과물 발표</i></div></div></div>
+            <div class="pr"><span class="ic"><svg viewBox="0 0 24 24"><rect x="6" y="8" width="12" height="10" rx="2"/><path d="M12 4v4M9 13h.01M15 13h.01"/></svg></span><div><strong>AI·로봇 기술창업</strong><div class="st"><i class="on">개념</i><i class="on">실습</i><i class="on">결과물 발표</i></div></div></div>
+          </div></div></div>
+        <div class="body">
+          <span class="tag">교육 프로그램</span>
+          <h3>배운 것을 직접 만들어 보는 교육</h3>
+          <p class="muted">AI로 웹·앱 만들기, 자기주도 학습과 진로 설계, AI·로봇 기술창업. 학교와 기관의 목적에 맞춰 회차와 실습을 짭니다.</p>
+          <span class="go">교육 문의 <span class="arr">→</span></span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- 인증 -->
+<section id="certs" class="wash">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow rv">CERTIFICATION</p>
+      <h2 class="rv" style="--i:1">ISO 국제표준 인증 4종</h2>
+      <p class="lead rv" style="--i:2">품질, 환경, 안전보건, 정보보호 경영시스템 인증을 받았습니다. 인증 범위는 학생기록 지원 플랫폼 소프트웨어 개발입니다.</p>
+    </div>
+    <div class="iso">
+      <article class="cert rv" style="--i:0"><div class="thumb"><img src="/home-assets/certs/iso9001.jpg" alt="ISO 9001 인증서" loading="lazy"></div>
+        <div class="info"><div class="std">ISO 9001</div><div class="nm">품질경영시스템</div><dl><dt>인증번호</dt><dd>QI036626</dd><dt>유효기간</dt><dd>2026.03.06 ~ 2029.03.05</dd></dl></div></article>
+      <article class="cert rv" style="--i:1"><div class="thumb"><img src="/home-assets/certs/iso14001.jpg" alt="ISO 14001 인증서" loading="lazy"></div>
+        <div class="info"><div class="std">ISO 14001</div><div class="nm">환경경영시스템</div><dl><dt>인증번호</dt><dd>EI069026</dd><dt>유효기간</dt><dd>2026.03.20 ~ 2029.03.19</dd></dl></div></article>
+      <article class="cert rv" style="--i:2"><div class="thumb"><img src="/home-assets/certs/iso45001.jpg" alt="ISO 45001 인증서" loading="lazy"></div>
+        <div class="info"><div class="std">ISO 45001</div><div class="nm">안전보건경영시스템</div><dl><dt>인증번호</dt><dd>OHI040326</dd><dt>유효기간</dt><dd>2026.03.20 ~ 2029.03.19</dd></dl></div></article>
+      <article class="cert rv" style="--i:3"><div class="thumb"><img src="/home-assets/certs/iso27001.jpg" alt="ISO/IEC 27001 인증서" loading="lazy"></div>
+        <div class="info"><div class="std">ISO/IEC 27001</div><div class="nm">정보보호경영시스템</div><dl><dt>인증번호</dt><dd>IS003270</dd><dt>유효기간</dt><dd>2026.03.27 ~ 2029.03.26</dd></dl></div></article>
+    </div>
+    <div class="body-row rv">
+      <img src="/home-assets/certs/icr_logo.png" alt="ICR 인증기관 로고">
+      <img src="/home-assets/certs/icr_seal.png" alt="ICR 등록 인증 마크">
+      <span class="sp">인증기관 International Certification Registrar(ICR)</span>
+      <img src="/home-assets/certs/iaf_ias.png" alt="IAF, IAS 인정 마크" style="height:44px">
+    </div>
+
+    <div class="cred">
+      <div class="cr rv" style="--i:0"><div class="mk"><img src="/home-assets/certs/koita.png" alt="한국산업기술진흥협회 KOITA 마크"></div><h3>연구개발전담부서</h3><p>한국산업기술진흥협회(KOITA) 인정</p></div>
+      <div class="cr rv" style="--i:1"><div class="mk"><img src="/home-assets/certs/kipo_emblem.png" alt="특허청 상징"></div><h3>특허 출원 2건</h3><p>VLA 모델 기반 메타인지 강화형 교육용 로봇 제어 장치·방법<br>멀티모달 기반 메타인지 정량화·동적 태스크 입도 조절 시스템</p><small>10-2026-0030998 · 10-2026-0031010 · 2026.02.19 출원 · 심사 중</small></div>
+      <div class="cr rv" style="--i:2"><div class="mk"><img class="wm" src="/home-assets/certs/kipris.png" alt="KIPRIS 특허정보검색서비스 로고"></div><h3>상표 등록결정 2건</h3><p>에듀원큐 · EDUONEQ (제41류 등)</p><small>40-2026-0104747 · 40-2026-0104765 · 2026.10.15 등록결정</small></div>
+      <div class="cr rv" style="--i:4"><div class="mk"><img src="/home-assets/certs/nvidia.png" alt="NVIDIA Inception Program 로고"></div><h3>NVIDIA Inception</h3><p>NVIDIA 스타트업 프로그램 선정</p><small>2026.10</small></div>
+      <div class="cr rv" style="--i:5"><div class="mk"><img src="/home-assets/certs/semas.png" alt="소상공인시장진흥공단 로고"></div><h3>AI 소상공인 활용지원 공급기업 선정</h3><p>소상공인시장진흥공단 AI 활용지원사업</p><small>2026</small></div>
+      <div class="cr rv" style="--i:3"><div class="mk"><img src="/home-assets/certs/dmi.png" alt="대구기계부품연구원 로고"></div><h3>휴머노이드 SI 기업 선정</h3><p>대구기계부품연구원</p><small>2025</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- 회사 · 연혁 -->
+<section id="company">
+  <div class="wrap hist">
+    <div class="stick">
+      <p class="eyebrow rv">COMPANY</p>
+      <h2 class="rv" style="--i:1;margin-top:12px">주식회사 에듀원큐</h2>
+      <dl class="facts rv" style="--i:2">
+        <dt>설립</dt><dd>2025년 9월 1일</dd>
+        <dt>대표이사</dt><dd>조광현</dd>
+        <dt>업종</dt><dd>응용 소프트웨어 개발 및 공급업</dd>
+        <dt>소재지</dt><dd>대구 동구 동대구로 465, 대구스케일업허브(DASH) 308호</dd>
+      </dl>
+      <div class="vision rv" style="--i:3"><small>비전</small><p class="vh">기술은 <em>첨단</em>으로,<br>교육은 더 <em>가까이</em></p><p class="vs">교육과 문서 현장의 반복 업무는 AI가 맡고, 사람은 가르치고 마주하는 일에 집중합니다.</p></div>
+    </div>
+    <div class="rail" id="rail" aria-label="연혁">
+      <div class="fill" aria-hidden="true"></div>
+      <div class="it"><time>2025.09</time><ul><li>주식회사 에듀원큐 설립, 대구스케일업허브(DASH) 입주</li><li>초기창업패키지(딥테크) 수행</li></ul></div>
+      <div class="it"><time>2025.10</time><ul><li>FIX 2025 참가</li></ul></div>
+      <div class="it"><time>2025</time><ul><li>대구기계부품연구원 휴머노이드 SI 기업 선정</li></ul></div>
+      <div class="it"><time>2026.02</time><ul><li>특허 2건 출원 (AI 교육용 로봇 제어, 메타인지 기반 태스크 입도 조절)</li></ul></div>
+      <div class="it"><time>2026.03</time><ul><li>Docs-ONEQ v1 개발 완료</li><li>ISO 9001·14001·45001·27001 인증 취득</li></ul></div>
+      <div class="it"><time>2026.05</time><ul><li>기관 대상 Docs-ONEQ PoC 수행</li></ul></div>
+      <div class="it"><time>2026.09</time><ul><li>기관 온프레미스 도입, 내부망 구축</li></ul></div>
+      <div class="it"><time>2026.10</time><ul><li>Docs-ONEQ 개인 구독 출시</li><li>상표 2건(에듀원큐·EDUONEQ) 등록결정</li><li>NVIDIA Inception 선정, FIX 2026 참가</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- 문의 -->
+<div class="wrap" id="contact" style="padding-bottom:var(--s9)">
+  <div class="contact rv">
+    <div>
+      <p class="eyebrow" style="color:var(--b300)">CONTACT</p>
+      <h2 style="margin-top:12px">현장에 맞는 AI,<br>처음부터 함께 만듭니다.</h2>
+      <p class="lead">학교와 기관의 업무 방식을 듣고, 도입부터 운영까지 같은 팀이 맡습니다. 기관은 유료 PoC로 먼저 써 보고 결정합니다.</p>
+      <div class="steps"><span>상담</span><span>유료 PoC</span><span>연간 계약</span><span>구축</span></div>
+      <dl class="cinfo">
+        <dt>전화</dt><dd>053-742-1007</dd>
+        <dt>팩스</dt><dd>0504-020-9437</dd>
+        <dt>이메일</dt><dd>ghcho@eduoneq.com</dd>
+      </dl>
+    </div>
+    <div class="form-host" data-form="c"></div>
+  </div>
+</div>
+</main>
+
+<footer>
+  <div class="wrap row">
+    <div>
+      <img src="/home-assets/logo.svg" alt="EDU ONEQ">
+      <p class="foot-slogan">기술은 첨단으로, 교육은 더 가까이</p>
+      <p>주식회사 에듀원큐 · 대표이사 조광현 · 사업자등록번호 168-88-03261<br>대구광역시 동구 동대구로 465, 3층 308호 (신천동, 대구스케일업허브)<br>TEL 053-742-1007 · FAX 0504-020-9437 · ghcho@eduoneq.com</p>
+    </div>
+    <p><a href="/terms/">이용약관</a> · <a href="/privacy/">개인정보처리방침</a><br>© EDU ONEQ Corp.</p>
+  </div>
+</footer>
+<div class="modal" id="modal" hidden>
+  <div class="ov" data-close></div>
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="m-title" aria-describedby="m-desc">
+    <div class="mh">
+      <div><h2 id="m-title">도입 문의</h2><p id="m-desc">지금 하는 업무와 쓰는 프로그램을 알려 주시면 담당자가 연락드립니다.</p></div>
+      <button class="x" type="button" data-close aria-label="닫기"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </div>
+    <div class="form-host" data-form="m"></div>
+  </div>
+</div>
+<template id="form-tpl">
+  <form class="form" novalidate>
+    <div class="row2">
+      <label class="field" data-f="org"><span>기관·회사명<b>*</b></span><input name="org" type="text" autocomplete="organization" placeholder="예: OO고등학교"><em class="err" aria-live="polite"></em></label>
+      <label class="field" data-f="name"><span>담당자 성함<b>*</b></span><input name="name" type="text" autocomplete="name"><em class="err" aria-live="polite"></em></label>
+    </div>
+    <div class="row2">
+      <label class="field" data-f="contact"><span>연락처 또는 이메일<b>*</b></span><input name="contact" type="text" autocomplete="email" placeholder="010-0000-0000 또는 이메일"><em class="err" aria-live="polite"></em></label>
+      <label class="field"><span>관심 제품</span><select name="product"><option>Docs-ONEQ</option><option>AIBU</option><option>에듀원큐 LMS</option><option>기업 AX</option><option>교육 프로그램</option></select></label>
+    </div>
+    <label class="field" data-f="msg"><span>문의 내용<b>*</b></span><textarea name="msg" placeholder="줄이고 싶은 업무를 적어 주세요."></textarea><em class="err" aria-live="polite"></em></label>
+    <div class="field consent-wrap" data-f="agree"><label class="consent"><input name="agree" type="checkbox">개인정보 수집·이용에 동의합니다. (문의 답변 목적) <a class="pv" href="/privacy/" target="_blank" rel="noopener">내용 보기</a></label><em class="err" aria-live="polite"></em></div>
+    <button class="btn plane" type="submit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M21 3L10 14M21 3l-7 18-4-7-7-4 18-7z"/></svg><span class="t1">문의 보내기</span></button>
+    <div class="done-msg" role="status"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><b>문의가 접수되었습니다.</b>남겨 주신 연락처로 담당자가 연락드립니다.</div></div>
+    <div class="fail-msg" role="alert"><svg viewBox="0 0 24 24"><path d="M12 8v5M12 16.5v.5M4 12a8 8 0 1016 0 8 8 0 00-16 0z"/></svg><div><b>문의를 보내지 못했습니다.</b><span class="fail-t">잠시 뒤 다시 시도하시거나 ghcho@eduoneq.com으로 보내 주세요.</span></div></div>
+  </form>
+</template>
+
+<script>
+document.documentElement.classList.add('js');
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+requestAnimationFrame(()=>document.body.classList.add('ready'));
+
+/* 협력 기관 마키: 3줄, 방향 교차, 복제 트랙은 보조기술에서 숨김 */
+const rows=[
+ [["gyeongbuk-ccei","경북창조경제혁신센터"],["daegu-edu","대구광역시교육청"],["gyeongbuk-edu","경상북도교육청"],["kosaf","한국장학재단"],["dgtp","대구테크노파크"],["yeungnam","영남대학교",1]],
+ [["keris","한국교육학술정보원"],["dash","대구스케일업허브 DASH",1],["dmmi","대구기계부품연구원"],["tictag","Tictag"],["green-umbrella","초록우산"],["dgist","DGIST 대구경북과학기술원"]].filter(x=>x[0]!=="dmmi"),
+ [["dmmi","대구기계부품연구원"],["ptbro","PTBRO"],["dip","대구디지털혁신진흥원"],["daegu-ccei","대구창조경제혁신센터"],["knu","경북대학교",1]]
+];
+const durs=[52,60,48];
+const host=document.getElementById('mqs');
+rows.forEach((r,k)=>{
+  const items=r.concat(r); // 화면 폭보다 길게
+  const ul=a=>'<ul'+(a?' aria-hidden="true"':'')+'>'+items.map(([f,n,t])=>'<li><img'+(t?' class="tall"':'')+' src="/home-assets/partners/'+f+'.png" alt="'+(a?'':n)+'" loading="lazy"></li>').join('')+'</ul>';
+  host.insertAdjacentHTML('beforeend','<div class="mq'+(k%2?' rev':'')+'" style="--dur:'+durs[k]+'s"><div class="mq-track">'+ul(false)+ul(true)+'</div></div>');
+});
+
+
+/* LMS 앱 미리보기: 메뉴 전환 + 6초마다 자동 순환 (사용자가 누르면 멈춤) */
+const days=['월 23','화 24','수 25','목 26','금 27'];
+const per=[['1','08:40'],['2','09:40'],['3','10:40'],['4','11:40'],['5','13:20'],['6','14:20'],['7','15:20']];
+const sub=[['국어','영어','수학','통합과학','통합사회'],['수학','국어','통합과학','영어','한국사'],['통합과학','수학','통합사회','미술','영어'],['영어','한국사','국어','미술','수학'],['통합사회','통합과학','음악','수학','체육'],['체육','정보','영어','국어','통합과학'],['창체','정보','진로','한국사','창체']];
+const room={'국어':'1-3 교실','수학':'1-3 교실','영어':'영어실','통합과학':'과학실','통합사회':'1-3 교실','한국사':'1-3 교실','미술':'미술실','음악':'음악실','체육':'체육관','정보':'컴퓨터실','창체':'1-3 교실','진로':'진로실'};
+function tt(big){let h='<span class="h">교시</span>'+days.map(d=>'<span class="h">'+d+'</span>').join('');
+  per.forEach((p,i)=>{h+='<span class="p">'+p[0]+(big?'<small>'+p[1]+'</small>':'')+'</span>';
+    sub[i].forEach((s,j)=>{const c=j===0?(i===3?'now':'today'):'';h+='<span class="'+c+'">'+s+(big?'<small>'+room[s]+'</small>':'')+'</span>';});});return h;}
+document.getElementById('tt-mini').innerHTML=tt(false);
+document.getElementById('tt-big').innerHTML=tt(true);
+const app=document.getElementById('app'), mis=[...app.querySelectorAll('button.mi')], crumbs={home:'학습 · 학생 홈',tt:'학습 · 시간표',task:'학습 · 수행평가',notice:'학교생활 · 학교 공지'};
+function show(v){mis.forEach(m=>m.classList.toggle('on',m.dataset.v===v));
+  app.querySelectorAll('.view').forEach(x=>x.classList.toggle('on',x.dataset.view===v));
+  document.getElementById('crumb').textContent=crumbs[v];}
+let auto=!reduce, order=['home','tt','task','notice'], k=0;
+mis.forEach(m=>m.addEventListener('click',()=>{auto=false;show(m.dataset.v);}));
+app.addEventListener('mouseenter',()=>app.dataset.hover=1);app.addEventListener('mouseleave',()=>delete app.dataset.hover);
+setInterval(()=>{if(!auto||app.dataset.hover||!app.classList.contains('in'))return;k=(k+1)%order.length;show(order[k]);},6000);
+
+/* 헤더 */
+addEventListener('scroll',()=>document.getElementById('hd').classList.toggle('scrolled',scrollY>8),{passive:true});
+
+/* 순차 등장 + 차트 채우기 트리거 */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;
+  const t=e.target; t.classList.add('in');
+  if(t.id==='proof'||t.id==='app'){t.classList.add('fill-on'); if(t.id==='proof') countUp(t);}
+  io.unobserve(t);}),{rootMargin:'0px 0px -12% 0px'});
+document.querySelectorAll('.rv,#proof').forEach(el=>io.observe(el));
+
+/* 숫자 카운트업 1000ms easeOutCubic (게시물 4: 막대와 같은 시간) */
+function countUp(root){root.querySelectorAll('.cnt').forEach(el=>{
+  const to=+el.dataset.to, dec=+el.dataset.dec; if(reduce){el.textContent=to.toFixed(dec);return;}
+  const t0=performance.now(), D=1000;
+  (function f(now){const p=Math.min(1,(now-t0)/D), v=to*(1-Math.pow(1-p,3)); el.textContent=v.toFixed(dec); if(p<1) requestAnimationFrame(f);})(t0);
+});}
+
+/* Download Ring (#21): 260ms 축소 → 1100ms 링 → 300ms 체크 → 600ms 유지 → 복귀 */
+const rb=document.getElementById('ring');
+function ring(){ if(reduce) return; rb.className='ring-btn';
+  setTimeout(()=>rb.classList.add('s1'),2200); setTimeout(()=>rb.classList.add('s2'),2460);
+  setTimeout(()=>rb.classList.add('s3'),3600); setTimeout(()=>{rb.className='ring-btn'},4600);}
+ring(); if(!reduce) setInterval(ring,6000);
+
+/* 문의 폼: 필수 항목 검증 → /api/consultation 전송 → 2xx일 때만 접수 메시지 */
+const tpl=document.getElementById('form-tpl');
+const msgs={org:'기관·회사명을 입력해 주세요.',name:'담당자 성함을 입력해 주세요.',contact:'연락처나 이메일을 입력해 주세요.',contactBad:'전화번호나 이메일 형식을 확인해 주세요.',msg:'문의 내용을 입력해 주세요.',msgShort:'문의 내용을 10자 이상 적어 주세요.',agree:'개인정보 수집·이용에 동의해 주세요.'};
+function check(f){
+  const v=n=>f.elements[n].value.trim(), errs={};
+  if(!v('org')) errs.org=msgs.org;
+  if(!v('name')) errs.name=msgs.name;
+  const c=v('contact');
+  const isMail=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(c), isTel=/^[0-9+\-\s()]+$/.test(c)&&c.replace(/\D/g,'').length>=9;
+  if(!c) errs.contact=msgs.contact; else if(!isMail&&!isTel) errs.contact=msgs.contactBad;
+  const m=v('msg'); if(!m) errs.msg=msgs.msg; else if(m.length<10) errs.msg=msgs.msgShort;
+  if(!f.elements.agree.checked) errs.agree=msgs.agree;
+  return errs;
+}
+function paint(f,errs){
+  f.querySelectorAll('[data-f]').forEach(w=>{const e=errs[w.dataset.f], inp=w.querySelector('input,textarea');
+    w.classList.toggle('invalid',!!e); w.querySelector('.err').textContent=e||'';
+    if(inp) inp.setAttribute('aria-invalid',e?'true':'false');});
+}
+document.querySelectorAll('.form-host').forEach(h=>{
+  const id=h.dataset.form; h.appendChild(tpl.content.cloneNode(true));
+  const f=h.querySelector('form');
+  f.querySelectorAll('[data-f]').forEach(w=>{const inp=w.querySelector('input,textarea'), er=w.querySelector('.err');
+    er.id=id+'-'+w.dataset.f+'-err';
+    if(inp){inp.id=id+'-'+w.dataset.f; inp.setAttribute('aria-describedby',er.id); inp.setAttribute('aria-required','true');}});
+  let tried=false;
+  f.addEventListener('input',()=>{f.classList.remove('sent','failed'); if(tried) paint(f,check(f));});
+  f.addEventListener('change',()=>{if(tried) paint(f,check(f));});
+  f.addEventListener('submit',e=>{e.preventDefault(); tried=true;
+    const errs=check(f); paint(f,errs);
+    const first=f.querySelector('.invalid input,.invalid textarea');
+    if(first){first.focus(); return;}
+    const btn=f.querySelector('.plane'); if(btn.disabled) return;
+    btn.classList.add('flying'); btn.disabled=true; f.classList.remove('sent','failed');
+    const v=n=>f.elements[n].value.trim();
+    const payload={kind:'homepage-inquiry',source:id==='m'?'eduoneq.com 도입 문의 팝업':'eduoneq.com 문의 섹션',
+      pageUrl:location.href,userAgent:navigator.userAgent,
+      answers:{stage:'홈페이지 도입 문의',business:v('org')+' / 담당자 '+v('name'),problem:v('msg'),
+        data:'-',output:'관심 제품: '+v('product'),contact:v('contact'),method:'-',consent:'동의하고 상담 요청'}};
+    const t0=performance.now();
+    fetch('/api/consultation',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)})
+      .then(r=>r.json().catch(()=>({})).then(j=>({ok:r.ok,j})))
+      .catch(()=>({ok:false,j:{}}))
+      .then(({ok})=>{const wait=Math.max(0,(reduce?0:420)-(performance.now()-t0));
+        setTimeout(()=>{btn.classList.remove('flying'); btn.disabled=false;
+          if(ok){f.reset(); tried=false; f.classList.add('sent');}
+          else{f.classList.add('failed');}},wait);});
+  });
+});
+
+/* 도입 문의 팝업: 오버레이, ESC·닫기 버튼, 포커스 가두기, 스크롤 잠금 */
+const modal=document.getElementById('modal'), sheet=modal.querySelector('.sheet'), opener=document.getElementById('open-modal');
+let lastFocus=null;
+const focusables=()=>[...sheet.querySelectorAll('button,input,select,textarea,a[href],[tabindex]:not([tabindex="-1"])')].filter(el=>!el.disabled&&el.offsetParent!==null);
+function onKey(e){
+  if(e.key==='Escape'){e.preventDefault(); closeModal(); return;}
+  if(e.key==='Tab'){const fs=focusables(); if(!fs.length) return; const a=fs[0], z=fs[fs.length-1];
+    if(!sheet.contains(document.activeElement)){e.preventDefault(); a.focus();}
+    else if(e.shiftKey&&document.activeElement===a){e.preventDefault(); z.focus();}
+    else if(!e.shiftKey&&document.activeElement===z){e.preventDefault(); a.focus();}}
+}
+function openModal(e){ if(e) e.preventDefault(); lastFocus=document.activeElement;
+  const gap=innerWidth-document.documentElement.clientWidth; if(gap) document.body.style.paddingRight=gap+'px';
+  document.body.classList.add('lock');
+  modal.hidden=false; modal.classList.remove('closing');
+  requestAnimationFrame(()=>requestAnimationFrame(()=>modal.classList.add('open')));
+  setTimeout(()=>{const i=sheet.querySelector('input'); if(i) i.focus();},reduce?0:60);
+  document.addEventListener('keydown',onKey);
+}
+function closeModal(){ modal.classList.remove('open'); modal.classList.add('closing');
+  document.removeEventListener('keydown',onKey);
+  setTimeout(()=>{modal.hidden=true; modal.classList.remove('closing'); document.body.classList.remove('lock'); document.body.style.paddingRight=''; if(lastFocus) lastFocus.focus();},reduce?0:180);
+}
+document.querySelectorAll('[data-modal]').forEach(b=>b.addEventListener('click',openModal));
+modal.querySelectorAll('[data-close]').forEach(b=>b.addEventListener('click',closeModal));
+
+/* LMS 화면 전환: 학생·교사 / 관리자 대시보드 */
+const lsw=document.querySelector('.lms-switch'), ltabs=[...lsw.querySelectorAll('[role=tab]')];
+function pick(t){
+  ltabs.forEach(x=>{const on=x===t; x.setAttribute('aria-selected',on); x.tabIndex=on?0:-1;
+    const pane=document.getElementById(x.dataset.pane); pane.hidden=!on;
+    if(on){pane.classList.add('in'); pane.classList.remove('swap-in'); void pane.offsetWidth; if(!reduce) pane.classList.add('swap-in');
+      if(pane.id==='adm'){pane.classList.remove('fill-on'); void pane.offsetWidth; requestAnimationFrame(()=>requestAnimationFrame(()=>pane.classList.add('fill-on')));}}});
+  lsw.classList.toggle('adm-on',t.dataset.pane==='adm');
+  if(t.dataset.pane==='adm') auto=false;
+}
+ltabs.forEach(t=>{t.addEventListener('click',()=>pick(t));
+  t.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault(); const n=ltabs[(ltabs.indexOf(t)+1)%2]; n.focus(); pick(n);}});});
+
+/* 연혁 스크롤 진행선 (게시물 5) */
+const rail=document.getElementById('rail'), its=[...rail.querySelectorAll('.it')];
+function onScroll(){const r=rail.getBoundingClientRect(), vh=innerHeight;
+  const p=Math.min(1,Math.max(0,(vh*0.6-r.top)/r.height));
+  rail.style.setProperty('--p',reduce?1:p.toFixed(3));
+  its.forEach(it=>it.classList.toggle('on',reduce||it.getBoundingClientRect().top<vh*0.6));}
+addEventListener('scroll',onScroll,{passive:true}); onScroll();
+</script>
 </body>
 </html>

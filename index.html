@@ -25,7 +25,7 @@
 <link rel="icon" href="/favicon.png?v=20260705-logo" type="image/png" sizes="512x512">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=20260705-logo" sizes="180x180">
 <link rel="preload" href="/home-assets/fonts/PretendardVariable.woff2" as="font" type="font/woff2" crossorigin>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"에듀원큐","alternateName":"EDU ONEQ","url":"https://eduoneq.com/","logo":"https://eduoneq.com/home-assets/logo.svg"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"에듀원큐","alternateName":"EDU ONEQ","url":"https://eduoneq.com/","logo":"https://eduoneq.comassets/logo.svg"}</script>
 <script src="https://wcs.naver.net/wcslog.js" defer async></script>
 <script src="/config/naver-log.js" defer async></script>
 <style>
@@ -525,6 +525,44 @@ footer p{line-height:1.8}
   .form .row2{grid-template-columns:1fr}
   .t-ring{grid-column:span 2}
 }
+
+/* 뉴스룸: 가로 카드 캐러셀 (scroll-snap + 화살표 + 드래그) */
+#news{--edge:max(24px,calc((100vw - 1200px)/2 + 24px));padding-bottom:var(--s9);overflow:hidden}
+.nw-head{display:flex;justify-content:space-between;align-items:flex-end;gap:var(--s6);margin-bottom:var(--s7)}
+.nw-head .sec-head{margin-bottom:0}
+.nw-ctrl{display:flex;gap:10px;flex:none}
+.nw-btn{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--ink);display:grid;place-items:center;cursor:pointer;transition:transform var(--d-release) var(--e-out),background var(--d-small) var(--e-std),color var(--d-small) var(--e-std),border-color var(--d-small) var(--e-std),opacity var(--d-small) var(--e-std)}
+.nw-btn svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.nw-btn:hover:not(:disabled){background:var(--ink);color:#fff;border-color:var(--ink)}
+.nw-btn:active:not(:disabled){transform:scale(.94)}
+.nw-btn:focus-visible{outline:2px solid var(--b400);outline-offset:2px}
+.nw-btn:disabled{opacity:.35;cursor:default}
+.nw-track{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:4px var(--edge) 28px;scroll-padding-inline:var(--edge);-webkit-overflow-scrolling:touch;scrollbar-width:none;overscroll-behavior-x:contain;cursor:grab}
+.nw-track::-webkit-scrollbar{display:none}
+.nw-track.drag{scroll-snap-type:none;scroll-behavior:auto;cursor:grabbing;user-select:none}
+.nw-track.drag a{pointer-events:none}
+.ncard{position:relative;flex:none;width:min(380px,calc(100vw - 72px));scroll-snap-align:start;background:#fff;border:1px solid var(--line);border-radius:24px;overflow:hidden;display:flex;flex-direction:column;transition:transform var(--d-release) var(--e-out),border-color var(--d-small) var(--e-std),box-shadow var(--d-small) var(--e-std)}
+a.ncard:hover{border-color:#C9D8F0;box-shadow:0 18px 40px -28px rgba(8,62,169,.35)}
+a.ncard:active{transform:scale(.985)}
+a.ncard:focus-visible{outline:2px solid var(--b400);outline-offset:3px}
+.ncard .pic{position:relative;aspect-ratio:16/9;overflow:hidden;background:var(--wash)}
+.ncard .pic img{width:100%;height:100%;object-fit:cover;transition:transform 600ms var(--e-std);-webkit-user-drag:none;user-select:none}
+a.ncard:hover .pic img{transform:scale(1.03)}
+.ncard .kind{position:absolute;left:14px;top:14px;font-size:12px;font-weight:650;padding:4px 10px;border-radius:999px;background:rgba(11,18,32,.78);color:#fff;backdrop-filter:blur(6px)}
+.ncard .kind.v{background:var(--b600)}
+.ncard .nb{padding:22px 24px 24px;display:flex;flex-direction:column;gap:10px;flex:1}
+.ncard .src{font-size:13.5px;color:var(--ink-3);display:flex;gap:8px;align-items:center}
+.ncard .src b{color:var(--ink-2);font-weight:650}
+.ncard .src i{width:3px;height:3px;border-radius:50%;background:#C2C9D4}
+.ncard h3{font-size:18px;line-height:1.5;letter-spacing:-.02em;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.ncard .go{margin-top:auto;padding-top:6px;font-size:14px;font-weight:620;color:var(--b600);display:inline-flex;gap:6px;align-items:center}
+.ncard .go .arr{transition:transform var(--d-small) var(--e-std)}
+.ncard.off .go{color:var(--ink-3);font-weight:560}
+.nw-bar{margin:4px var(--edge) 0;height:3px;border-radius:2px;background:var(--line);position:relative;overflow:hidden;max-width:1152px}
+.nw-bar i{position:absolute;left:0;top:0;bottom:0;width:var(--w,30%);border-radius:2px;background:var(--grad);transform:translateX(var(--x,0));transition:transform 120ms linear}
+@media (min-width:1248px){.nw-bar{margin-inline:auto;width:calc(100% - 48px)}}
+@media (max-width:960px){.nw-head{align-items:flex-start;flex-direction:column;gap:var(--s5)}.nw-ctrl{display:none}.nw-track{gap:14px}}
+@media (pointer:coarse){.nw-track{cursor:auto}}
 /* 모션 줄이기 */
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{transition-duration:1ms!important;transition-delay:0ms!important;animation:none!important;scroll-behavior:auto!important}
@@ -532,6 +570,7 @@ footer p{line-height:1.8}
   .bars i,.tr i,.mark::before{transform:none!important}
   .ringv .fg{stroke-dashoffset:var(--off,22)!important}
   .rail .fill{transform:scaleY(1)!important}
+  .nw-track{scroll-behavior:auto!important}
   .mq{-webkit-mask-image:none;mask-image:none}
   .mq-track{width:auto}
   .mq ul{flex-wrap:wrap;justify-content:center;padding:0}
@@ -550,6 +589,7 @@ footer p{line-height:1.8}
       <li><a href="#ax">기업 AX·교육</a></li>
       <li><a href="#certs">인증</a></li>
       <li><a href="#company">회사</a></li>
+      <li><a href="#news">뉴스룸</a></li>
     </ul>
     <a class="btn primary sm" href="#contact" id="open-modal" data-modal aria-haspopup="dialog">도입 문의</a>
   </div>
@@ -943,6 +983,42 @@ footer p{line-height:1.8}
   </div>
 </section>
 
+<!-- 뉴스룸 -->
+<section id="news" class="wash" aria-labelledby="news-title">
+  <div class="wrap nw-head">
+    <div class="sec-head">
+      <p class="eyebrow rv">NEWSROOM</p>
+      <h2 class="rv" id="news-title" style="--i:1">에듀원큐 뉴스룸</h2>
+      <p class="lead rv" style="--i:2">에듀원큐와 조광현 대표를 다룬 기사와 영상을 모았습니다.</p>
+    </div>
+    <div class="nw-ctrl rv" style="--i:2">
+      <button class="nw-btn" type="button" id="nw-prev" aria-label="이전 소식" aria-controls="nw-track"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button class="nw-btn" type="button" id="nw-next" aria-label="다음 소식" aria-controls="nw-track"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+    </div>
+  </div>
+  <div class="rv" style="--i:3">
+    <div class="nw-track" id="nw-track" role="region" aria-roledescription="carousel" aria-label="뉴스룸 카드 목록">
+      <a class="ncard" href="https://www.imaeil.com/page/view/2026040811464701294" target="_blank" rel="noopener noreferrer">
+        <div class="pic"><img src="/home-assets/news/maeil.jpg" alt="" width="800" height="450" loading="lazy" draggable="false"><span class="kind">기사</span></div>
+        <div class="nb"><p class="src"><b>매일신문</b><i></i><time>2026.04.08</time></p><h3>조광현 에듀원큐 대표 “입시 부담 덜어주는 AI, 교육 플랫폼 진화”</h3><span class="go">원문 보기 <span class="arr">→</span><span class="sr"> (새 탭)</span></span></div>
+      </a>
+      <a class="ncard" href="https://news.unn.net/news/articleView.html?idxno=591767" target="_blank" rel="noopener noreferrer">
+        <div class="pic"><img src="/home-assets/news/unn.jpg" alt="" width="800" height="450" loading="lazy" draggable="false"><span class="kind">기사</span></div>
+        <div class="nb"><p class="src"><b>한국대학신문</b><i></i><time>2026.04.16</time></p><h3>‘에듀원큐’, 2026 재도전성공패키지 선정… AI가 직접 문서 변환·편집</h3><span class="go">원문 보기 <span class="arr">→</span><span class="sr"> (새 탭)</span></span></div>
+      </a>
+      <div class="ncard off">
+        <div class="pic"><img src="/home-assets/news/dgtp.jpg" alt="" width="800" height="450" loading="lazy" draggable="false"><span class="kind v">영상</span></div>
+        <div class="nb"><p class="src"><b>대구테크노파크 YouTube</b><i></i><time>2026</time></p><h3>교육의 판을 바꿀 AI 기술, 한큐에 해결</h3><span class="go">영상 링크 준비 중</span></div>
+      </div>
+      <a class="ncard" href="https://www.kbsm.net/news/view.php?idx=500362" target="_blank" rel="noopener noreferrer">
+        <div class="pic"><img src="/home-assets/news/kbsm.jpg" alt="" width="800" height="450" loading="lazy" draggable="false"><span class="kind">기사</span></div>
+        <div class="nb"><p class="src"><b>경북신문</b><i></i><time>2025.12.08</time></p><h3>대구청년창업센터 입주기업, 한국장학재단에 800만 원 기부</h3><span class="go">원문 보기 <span class="arr">→</span><span class="sr"> (새 탭)</span></span></div>
+      </a>
+    </div>
+    <div class="nw-bar" aria-hidden="true"><i id="nw-bar"></i></div>
+  </div>
+</section>
+
 <!-- 문의 -->
 <div class="wrap" id="contact" style="padding-bottom:var(--s9)">
   <div class="contact rv">
@@ -1159,6 +1235,35 @@ function onScroll(){const r=rail.getBoundingClientRect(), vh=innerHeight;
   rail.style.setProperty('--p',reduce?1:p.toFixed(3));
   its.forEach(it=>it.classList.toggle('on',reduce||it.getBoundingClientRect().top<vh*0.6));}
 addEventListener('scroll',onScroll,{passive:true}); onScroll();
+
+/* 뉴스룸 캐러셀: 화살표, 드래그(마우스), 진행 막대. 터치는 기본 스와이프와 scroll-snap */
+(function(){
+  const tr=document.getElementById('nw-track'); if(!tr) return;
+  const prev=document.getElementById('nw-prev'), next=document.getElementById('nw-next'), bar=document.getElementById('nw-bar');
+  const cards=[...tr.children];
+  const step=()=>{const a=cards[0], b=cards[1]; return b?b.offsetLeft-a.offsetLeft:a.offsetWidth+20;};
+  function sync(){
+    const max=tr.scrollWidth-tr.clientWidth, x=tr.scrollLeft;
+    prev.disabled=x<=2; next.disabled=x>=max-2;
+    const w=Math.min(1,tr.clientWidth/tr.scrollWidth), travel=bar.parentElement.clientWidth*(1-w);
+    bar.style.setProperty('--w',(w*100).toFixed(1)+'%');
+    bar.style.setProperty('--x',(max>0?x/max*travel:0).toFixed(1)+'px');
+  }
+  const go=d=>tr.scrollBy({left:d*step(),behavior:reduce?'auto':'smooth'});
+  prev.addEventListener('click',()=>go(-1)); next.addEventListener('click',()=>go(1));
+  tr.addEventListener('scroll',sync,{passive:true}); addEventListener('resize',sync); sync();
+  tr.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();go(1);}else if(e.key==='ArrowLeft'){e.preventDefault();go(-1);}});
+  let down=false,moved=false,sx=0,sl=0;
+  tr.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse'||e.button!==0) return; down=true;moved=false;sx=e.clientX;sl=tr.scrollLeft;});
+  addEventListener('pointermove',e=>{if(!down) return; const dx=e.clientX-sx;
+    if(!moved&&Math.abs(dx)>5){moved=true;tr.classList.add('drag');}
+    if(moved) tr.scrollLeft=sl-dx;});
+  function end(){ if(!down) return; down=false; if(!moved) return;
+    const x=tr.scrollLeft, t=cards.map(c=>c.offsetLeft-cards[0].offsetLeft), i=t.reduce((b,v,k)=>Math.abs(v-x)<Math.abs(t[b]-x)?k:b,0);
+    tr.classList.remove('drag'); tr.scrollTo({left:t[i],behavior:reduce?'auto':'smooth'}); }
+  addEventListener('pointerup',end); addEventListener('pointercancel',end);
+  tr.addEventListener('dragstart',e=>e.preventDefault());
+})();
 </script>
 </body>
 </html>
